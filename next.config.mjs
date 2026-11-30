@@ -33,6 +33,11 @@ const nextConfig = {
         permanent: false,
       },
       {
+        source: '/achev',
+        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=achev&utm_medium=website',
+        permanent: false,
+      },
+      {
         source: '/irc/signup',
         destination: 'https://app.findhaven.org/signup?usertype=refugee&utm_campaign=referral&utm_source=irc&utm_medium=website',
         permanent: false,
