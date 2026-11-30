@@ -55,6 +55,8 @@ export function middleware(request: NextRequest) {
     pathname === "/tbb/signup/" ||
     pathname === "/irc" ||
     pathname === "/irc/" ||
+    pathname === "/achev" ||
+    pathname === "/achev/" ||
     pathname === "/irc/signup" ||
     pathname === "/irc/signup/" ||
     pathname === "/irc/refer" ||
