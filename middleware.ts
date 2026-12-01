@@ -9,6 +9,8 @@ const FBCLID_MAX_LENGTH = 512
 const OPPREF_COOKIE_NAME = "haven_oppref"
 const OPPREF_COOKIE_MAX_AGE_SECONDS = 30 * 24 * 60 * 60
 const OPPREF_MAX_LENGTH = 512
+// app.findhaven.org reads it at signup under /api; keep it out of /ingest.
+const OPPREF_COOKIE_PATH = "/api"
 
 function getRequestHost(request: NextRequest): string {
   const raw =
@@ -57,7 +59,7 @@ function persistOppref(
 
   response.cookies.set(OPPREF_COOKIE_NAME, oppref, {
     ...(isHavenHostExactly(host) ? { domain: "findhaven.org" } : {}),
-    path: "/",
+    path: OPPREF_COOKIE_PATH,
     maxAge: OPPREF_COOKIE_MAX_AGE_SECONDS,
     httpOnly: true,
     secure: true,
