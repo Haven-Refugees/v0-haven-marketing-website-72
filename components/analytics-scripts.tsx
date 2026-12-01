@@ -4,6 +4,7 @@ import Script from "next/script"
 import { useEffect, useState } from "react"
 
 const CONSENT_KEY = "haven-cookie-consent"
+const OPENAI_ADS_PIXEL_ID = "DJLN3Cc2uhDVhCrT9oAbGU"
 
 /**
  * GTM + Google Consent Mode v2 — always rendered so GA/Ads tags are
@@ -70,6 +71,23 @@ export function FacebookPixel() {
         />
       </noscript>
     </>
+  )
+}
+
+/**
+ * OpenAI (ChatGPT) Ads pixel. Consent is read before init because the pixel
+ * drops events sent while consent is denied and never replays them.
+ */
+export function OpenAIAdsPixel() {
+  return (
+    <Script id="openai-ads-pixel" strategy="afterInteractive">{`
+      !function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");
+      var granted = false;
+      try { granted = localStorage.getItem("${CONSENT_KEY}") === "all" } catch (e) {}
+      oaiq("consent", granted);
+      oaiq("init", { pixelId: "${OPENAI_ADS_PIXEL_ID}" });
+      oaiq("measure", "page_viewed", { type: "contents" });
+    `}</Script>
   )
 }
 

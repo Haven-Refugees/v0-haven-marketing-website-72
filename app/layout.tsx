@@ -3,7 +3,7 @@ import { Inter, Montserrat, Roboto_Mono } from 'next/font/google'
 import { headers } from 'next/headers'
 import { defaultLocale, rtlLocales, isValidLocale, type Locale } from '@/lib/i18n-config'
 import { TrackingProvider } from '@/components/tracking-provider'
-import { GoogleTagManager, FacebookPixel, ConsentGatedScripts } from '@/components/analytics-scripts'
+import { GoogleTagManager, FacebookPixel, OpenAIAdsPixel, ConsentGatedScripts } from '@/components/analytics-scripts'
 import './globals.css'
 
 const inter = Inter({ 
@@ -49,6 +49,7 @@ export default async function RootLayout({
         </TrackingProvider>
         <GoogleTagManager />
         <FacebookPixel />
+        <OpenAIAdsPixel />
         <ConsentGatedScripts />
       </body>
     </html>
