@@ -9,6 +9,7 @@ import { HomeNewVideos } from "@/components/home-new/videos"
 import { HomeNewFaq } from "@/components/home-new/faq"
 import { HomeNewVision } from "@/components/home-new/vision"
 import { HomeNewClosingCta } from "@/components/home-new/closing-cta"
+import { HomeNewFooter } from "@/components/home-new/footer"
 import "@/components/home-new/home-new.css"
 
 export const metadata: Metadata = {
@@ -33,6 +34,7 @@ export default function HomeNewPage() {
         <HomeNewVision />
         <HomeNewClosingCta />
       </main>
+      <HomeNewFooter />
     </div>
   )
 }

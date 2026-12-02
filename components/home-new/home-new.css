@@ -2412,6 +2412,151 @@
   }
 }
 
+/* Footer */
+.hn-foot {
+  background: var(--hn-white);
+  padding: 56px 0 40px;
+  font-family: var(--hn-font-body);
+}
+
+.hn-foot-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px 64px;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: var(--hn-gutter);
+}
+
+.hn-foot-brand {
+  flex: 1 1 260px;
+  max-width: 340px;
+}
+
+.hn-foot-logo {
+  display: block;
+  width: auto;
+  height: 30px;
+}
+
+.hn-foot-about,
+.hn-foot-charity {
+  margin: 16px 0 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--hn-body);
+}
+
+.hn-foot-charity {
+  margin-top: 8px;
+}
+
+.hn-foot-inline-link {
+  font-weight: 600;
+  color: var(--hn-blue);
+  text-decoration: none;
+}
+
+.hn-foot-inline-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hn-foot-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 56px;
+}
+
+.hn-foot-heading {
+  margin: 0;
+  font-family: var(--hn-font-heading);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.3;
+  color: var(--hn-text);
+}
+
+.hn-foot-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hn-foot-link {
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--hn-body);
+  text-decoration: none;
+  transition: color 200ms ease;
+}
+
+.hn-foot-link:hover {
+  color: var(--hn-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hn-foot-link:focus-visible,
+.hn-foot-inline-link:focus-visible {
+  outline: 2px solid var(--hn-blue);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.hn-foot-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  max-width: 1200px;
+  margin: 40px auto 0;
+  padding: 24px var(--hn-gutter) 0;
+  border-top: 1px solid var(--hn-border);
+  font-size: 14px;
+  line-height: 1.5;
+  color: #5e5a68;
+}
+
+.hn-foot-bottom p {
+  margin: 0;
+}
+
+.hn-foot-social {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hn-foot-social .hn-foot-link {
+  font-size: 14px;
+}
+
+@media (max-width: 759.98px) {
+  .hn-foot {
+    padding: 40px 0 28px;
+  }
+
+  .hn-foot-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 20px;
+    width: 100%;
+  }
+
+  .hn-foot-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
 /* "Log in" stays available inside the menu on very narrow phones */
 @media (max-width: 359.98px) {
   .hn-mobile-login {
