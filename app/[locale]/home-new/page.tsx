@@ -4,6 +4,7 @@ import { HomeNewHero } from "@/components/home-new/hero"
 import { HomeNewTrustBand } from "@/components/home-new/trust-band"
 import { HomeNewHowItWorks } from "@/components/home-new/how-it-works"
 import { HomeNewForCanadians } from "@/components/home-new/for-canadians"
+import { HomeNewForNewcomers } from "@/components/home-new/for-newcomers"
 import "@/components/home-new/home-new.css"
 
 export const metadata: Metadata = {
@@ -22,6 +23,7 @@ export default function HomeNewPage() {
         <HomeNewTrustBand />
         <HomeNewHowItWorks />
         <HomeNewForCanadians />
+        <HomeNewForNewcomers />
       </main>
     </div>
   )
