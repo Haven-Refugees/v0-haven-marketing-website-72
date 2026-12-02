@@ -82,6 +82,12 @@ export function middleware(request: NextRequest) {
     return NextResponse.next()
   }
 
+  // Temporary: while /home-new is being built, the v0 preview (dev server only)
+  // opens on it. The current homepage is still at /en. Remove once /home-new ships.
+  if (process.env.NODE_ENV === "development" && pathname === "/") {
+    return NextResponse.redirect(new URL(`/${defaultLocale}/home-new`, request.url))
+  }
+
   // Check if the pathname already starts with a locale
   const segments = pathname.split("/")
   const pathnameLocale = segments[1]
