@@ -20,10 +20,6 @@ const VOLUNTEER_QUESTIONS: QA[] = [
     a: "Whatever helps most: daily life, work, your city, or practice for something specific, like a job interview or a phone call. Haven’s conversation guides have ideas if you get stuck.",
   },
   {
-    q: "How does Haven keep members safe?",
-    a: "Every member, newcomer or volunteer, verifies their ID before joining. You choose who you talk to, and you can keep your profile invisible.",
-  },
-  {
     q: "How long do I have to commit?",
     a: "There’s no minimum commitment. Some matches meet once; others meet for years. You decide together.",
   },
