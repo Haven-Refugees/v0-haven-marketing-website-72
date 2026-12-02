@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { HomeNewHeader } from "@/components/home-new/header"
 import { HomeNewHero } from "@/components/home-new/hero"
+import { HomeNewTrustBand } from "@/components/home-new/trust-band"
 import "@/components/home-new/home-new.css"
 
 export const metadata: Metadata = {
@@ -16,6 +17,7 @@ export default function HomeNewPage() {
       <HomeNewHeader />
       <main>
         <HomeNewHero />
+        <HomeNewTrustBand />
         <div aria-hidden="true" style={{ height: 1200 }} />
       </main>
     </div>

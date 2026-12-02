@@ -623,6 +623,131 @@
   }
 }
 
+/* Trust band */
+.hn-trust {
+  background: var(--hn-white);
+  padding: 32px 24px;
+}
+
+.hn-trust-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+}
+
+.hn-trust-item {
+  display: flex;
+  align-items: center;
+}
+
+.hn-trust-item-press {
+  gap: 14px;
+  padding-inline-end: 48px;
+  border-inline-end: 1px solid var(--hn-border);
+}
+
+.hn-trust-press-label {
+  font-family: var(--hn-font-body);
+  font-weight: 600;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.3;
+  color: var(--hn-body);
+  white-space: nowrap;
+}
+
+.hn-trust-cbc {
+  height: clamp(32px, 3vw, 44px);
+  width: auto;
+}
+
+.hn-trust-item-charity {
+  gap: 12px;
+}
+
+.hn-trust-icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  color: var(--hn-blue);
+}
+
+.hn-trust-charity-label {
+  font-family: var(--hn-font-body);
+  font-weight: 600;
+  font-size: clamp(17px, 1.5vw, 21px);
+  line-height: 1.3;
+  color: var(--hn-text);
+}
+
+@media (max-width: 759.98px) {
+  .hn-trust-row {
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    gap: 0;
+  }
+
+  .hn-trust-item {
+    grid-area: 1 / 1;
+    min-height: 48px;
+    justify-content: center;
+    text-align: center;
+    animation: hn-trust-rotate 8s ease infinite;
+  }
+
+  .hn-trust-item-press {
+    padding-inline-end: 0;
+    border-inline-end: 0;
+  }
+
+  .hn-trust-item-charity {
+    animation-delay: -4s;
+  }
+
+  .hn-trust-press-label,
+  .hn-trust-charity-label {
+    font-size: 15px;
+  }
+
+  .hn-trust-cbc {
+    height: 32px;
+  }
+
+  .hn-trust-icon {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+/* Each item is shown for 4s; the 500ms swap overlaps so one fades out as the other fades in */
+@keyframes hn-trust-rotate {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  43.75% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  93.74% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  93.75% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 /* "Log in" stays available inside the menu on very narrow phones */
 @media (max-width: 359.98px) {
   .hn-mobile-login {
@@ -653,6 +778,21 @@
 
   .hn-hero-btn:hover,
   .hn-hero-btn:focus-visible {
+    transform: none;
+  }
+}
+
+@media (max-width: 759.98px) and (prefers-reduced-motion: reduce) {
+  .hn-trust-row {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .hn-trust-item {
+    grid-area: auto;
+    animation: none !important;
+    opacity: 1;
     transform: none;
   }
 }
