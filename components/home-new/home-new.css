@@ -591,10 +591,14 @@
   }
 
   .hn-hero-pill {
-    order: 2;
-    margin: 14px 0 0;
-    padding: 7px 11px;
-    font-size: 13px;
+  order: 2;
+  max-width: 100%;
+  margin: 14px 0 0;
+  padding: 7px 11px;
+  font-size: 13px;
+  white-space: normal;
+  text-align: center;
+  text-wrap: balance;
   }
 
   .hn-hero-pill-long {
@@ -2574,11 +2578,88 @@
   }
 }
 
+/* Language menu */
+.hn-lang-wrap {
+  position: relative;
+}
+
+.hn-lang-chevron {
+  transition: transform 200ms ease;
+}
+
+.hn-lang[aria-expanded="true"] .hn-lang-chevron {
+  transform: rotate(180deg);
+}
+
+.hn-lang-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  inset-inline-end: 0;
+  z-index: 60;
+  min-width: 190px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--hn-white);
+  border: 1px solid var(--hn-border);
+  border-radius: 14px;
+  box-shadow: 0 16px 40px rgba(17, 24, 80, 0.16);
+}
+
+.hn-lang-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  font-family: var(--hn-font-body);
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--hn-text);
+  text-decoration: none;
+}
+
+.hn-lang-option:hover {
+  background: #f3f1f8;
+}
+
+.hn-lang-option[aria-current="true"] {
+  font-weight: 700;
+  color: var(--hn-blue);
+}
+
+.hn-lang-option:focus-visible {
+  outline: 2px solid var(--hn-blue);
+  outline-offset: -2px;
+}
+
+.hn-menu-footer .hn-lang-wrap {
+  width: 100%;
+}
+
+.hn-menu-footer .hn-lang-menu {
+  position: static;
+  margin-top: 4px;
+  box-shadow: none;
+}
+
 /* "Log in" stays available inside the menu on very narrow phones */
-@media (max-width: 359.98px) {
+  @media (max-width: 359.98px) {
   .hn-mobile-login {
-    display: none;
+  display: none;
   }
+  }
+
+/* Longer translations can't fit "Log in" beside "Join Haven"; it stays in the menu */
+.hn-header:is([data-compact="1"], [data-compact="2"]) .hn-mobile-login {
+  display: none;
+}
+
+.hn-mobile-login,
+.hn-mobile .hn-btn-join {
+  white-space: nowrap;
 }
 
 @keyframes hn-panel-in {

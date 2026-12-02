@@ -22,7 +22,7 @@ const BENEFITS = [
 ]
 
 export function HomeNewVision() {
-  const { t } = useTranslation()
+  const { t, link } = useTranslation()
 
   return (
     <section id="vision" className="hn-vis" aria-labelledby="hn-vis-title">
@@ -46,7 +46,7 @@ export function HomeNewVision() {
               </li>
             ))}
           </ul>
-          <a href="https://findhaven.org/en/about" className="hn-vis-btn">
+          <a href={link("/about")} className="hn-vis-btn">
             {t("Our vision")}
           </a>
         </div>

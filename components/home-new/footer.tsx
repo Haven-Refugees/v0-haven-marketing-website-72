@@ -6,22 +6,22 @@ const COLUMNS = [
   {
     title: "Volunteers",
     links: [
-      { label: "How you can help", href: "https://findhaven.org/en/for-canadians" },
+      { label: "How you can help", href: "/for-canadians" },
       { label: "Volunteer questions", href: "#faq" },
     ],
   },
   {
     title: "Newcomers",
     links: [
-      { label: "How we help", href: "https://findhaven.org/en/for-newcomers" },
-      { label: "Classes", href: "https://findhaven.org/en/language-refugees" },
+      { label: "How we help", href: "/for-newcomers" },
+      { label: "Classes", href: "/language-refugees" },
     ],
   },
   {
     title: "About Haven",
     links: [
-      { label: "Our vision", href: "https://findhaven.org/en/about" },
-      { label: "Our team", href: "https://findhaven.org/en/about" },
+      { label: "Our vision", href: "/about" },
+      { label: "Our team", href: "/meet-the-team" },
       { label: "Full FAQ", href: "https://findhaven.gorgias.help/en-US" },
     ],
   },
@@ -34,7 +34,7 @@ const SOCIALS = [
 ]
 
 export function HomeNewFooter() {
-  const { t } = useTranslation()
+  const { t, link } = useTranslation()
 
   return (
     <footer id="about" className="hn-foot">
@@ -59,10 +59,10 @@ export function HomeNewFooter() {
             <div key={column.title} className="hn-foot-col">
               <h2 className="hn-foot-heading">{t(column.title)}</h2>
               <ul className="hn-foot-links">
-                {column.links.map((link) => (
-                  <li key={link.label}>
-                    <a href={link.href} className="hn-foot-link">
-                      {t(link.label)}
+                {column.links.map((item) => (
+                  <li key={item.label}>
+                    <a href={item.href.startsWith("/") ? link(item.href) : item.href} className="hn-foot-link">
+                      {t(item.label)}
                     </a>
                   </li>
                 ))}

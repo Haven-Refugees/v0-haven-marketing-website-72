@@ -4,7 +4,7 @@ import { useRef } from "react"
 import { Check, ChevronLeft, ChevronRight } from "lucide-react"
 import { useTranslation } from "@/lib/i18n"
 
-const LEARN_MORE_URL = "https://www.findhaven.org/en/for-newcomers"
+const LEARN_MORE_PATH = "/for-newcomers"
 
 const PROGRAMS = [
   {
@@ -35,7 +35,7 @@ const PROGRAMS = [
 const CARD_GAP = 14
 
 export function HomeNewForNewcomers() {
-  const { t } = useTranslation()
+  const { t, link } = useTranslation()
   const rowRef = useRef<HTMLDivElement>(null)
 
   const scrollByCard = (direction: 1 | -1) => {
@@ -73,7 +73,7 @@ export function HomeNewForNewcomers() {
                 <a href={program.href} className="hn-nc-btn">
                   {t(program.cta)}
                 </a>
-                <a href={LEARN_MORE_URL} className="hn-nc-link">
+                <a href={link(LEARN_MORE_PATH)} className="hn-nc-link">
                   {t("Learn more")}
                   <span className="sr-only">
                     {": "}
