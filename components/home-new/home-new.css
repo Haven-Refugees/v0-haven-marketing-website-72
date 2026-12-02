@@ -1102,6 +1102,274 @@
   }
 }
 
+/* For Canadians */
+.hn-ca {
+  background: var(--hn-white);
+}
+
+.hn-ca-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.hn-ca-main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hn-ca-main .hn-eyebrow {
+  margin: 0;
+}
+
+.hn-ca-title {
+  margin: 12px 0 0;
+}
+
+.hn-ca-points {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin: 40px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hn-ca-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.hn-ca-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ffe1d8;
+  color: var(--hn-coral);
+}
+
+.hn-ca-point-content {
+  flex: 1;
+  min-width: 0;
+  padding-top: 2px;
+}
+
+.hn-ca-point-title {
+  margin: 0;
+  font-family: var(--hn-font-heading);
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 1.3;
+  color: var(--hn-text);
+}
+
+.hn-ca-toggle {
+  display: none;
+}
+
+.hn-ca-point-text {
+  margin: 6px 0 0;
+  font-family: var(--hn-font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--hn-body);
+  text-wrap: pretty;
+}
+
+.hn-ca-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hn-ca-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 9999px;
+  font-family: var(--hn-font-body);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.3;
+  color: var(--hn-text);
+}
+
+.hn-ca-chip-coral {
+  background: #ffe1d8;
+}
+
+.hn-ca-chip-blue {
+  background: #dce4fd;
+}
+
+.hn-ca-chip-lilac {
+  background: var(--hn-lilac);
+}
+
+.hn-ca-chip-yellow {
+  background: #fff1c9;
+}
+
+.hn-ca-chip-green {
+  background: #ddf3e4;
+}
+
+.hn-ca-live {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 40px 0 0;
+  font-family: var(--hn-font-body);
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--hn-text);
+}
+
+.hn-ca-live strong {
+  font-weight: 800;
+}
+
+.hn-ca-live-dot {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #1fa971;
+  transform: translateY(-1px);
+}
+
+.hn-ca-btn {
+  margin-top: 20px;
+}
+
+.hn-ca-testimonials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 520px;
+  padding: 32px;
+  border-radius: 28px;
+  background: var(--hn-coral-pale);
+  text-align: center;
+  font-family: var(--hn-font-heading);
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--hn-muted);
+}
+
+@media (max-width: 759.98px) {
+  .hn-ca-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .hn-ca-main {
+    align-items: stretch;
+  }
+
+  .hn-ca-points {
+    gap: 4px;
+    margin-top: 28px;
+  }
+
+  .hn-ca-point {
+    gap: 14px;
+    border-bottom: 1px solid var(--hn-border);
+    padding-bottom: 4px;
+  }
+
+  .hn-ca-icon {
+    width: 40px;
+    height: 40px;
+    margin-top: 4px;
+  }
+
+  .hn-ca-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .hn-ca-point-content {
+    padding-top: 0;
+  }
+
+  .hn-ca-title-static {
+    display: none;
+  }
+
+  .hn-ca-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    min-height: 48px;
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    color: inherit;
+    text-align: start;
+    cursor: pointer;
+  }
+
+  .hn-ca-toggle:focus-visible {
+    outline: 2px solid var(--hn-blue);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  .hn-ca-point-title {
+    font-size: 17px;
+  }
+
+  .hn-ca-chevron {
+    flex-shrink: 0;
+    color: var(--hn-muted);
+    transition: transform 220ms ease;
+  }
+
+  .hn-ca-point[data-open="true"] .hn-ca-chevron {
+    transform: rotate(180deg);
+  }
+
+  .hn-ca-point[data-open="false"] .hn-ca-point-body {
+    display: none;
+  }
+
+  .hn-ca-point-body {
+    padding-bottom: 14px;
+  }
+
+  .hn-ca-point-text {
+    margin-top: 0;
+  }
+
+  .hn-ca-live {
+    margin-top: 28px;
+    font-size: 17px;
+  }
+
+  .hn-ca-btn {
+    width: 100%;
+  }
+
+  .hn-ca-testimonials {
+    min-height: 320px;
+  }
+}
+
 /* "Log in" stays available inside the menu on very narrow phones */
 @media (max-width: 359.98px) {
   .hn-mobile-login {
