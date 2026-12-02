@@ -292,7 +292,7 @@
 .hn-mobile {
   display: none;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
 }
 
 .hn-mobile-login {
@@ -319,7 +319,7 @@
   justify-content: center;
   width: 44px;
   height: 44px;
-  margin-inline-end: -10px;
+  margin-inline-end: -8px;
   border: 0;
   border-radius: 9999px;
   background: none;
@@ -390,6 +390,37 @@
 
   .hn-logo img {
     height: 26px;
+  }
+
+  .hn-header-bar {
+    gap: 10px;
+    padding-inline: 16px;
+  }
+
+  .hn-mobile {
+    gap: 6px;
+  }
+
+  .hn-mobile-login {
+    font-size: 14px;
+    padding: 8px 2px;
+  }
+
+  .hn-header .hn-btn.hn-btn-sm {
+    padding: 0 12px;
+  }
+
+  .hn-menu-btn {
+    width: 40px;
+    height: 40px;
+    margin-inline-end: -6px;
+  }
+}
+
+/* "Log in" stays available inside the menu on very narrow phones */
+@media (max-width: 359.98px) {
+  .hn-mobile-login {
+    display: none;
   }
 }
 
