@@ -1650,6 +1650,190 @@
   }
 }
 
+/* See Haven in action */
+.hn-vid {
+  background: var(--hn-white);
+  padding-block: clamp(40px, 5vw, 64px);
+}
+
+.hn-vid-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+}
+
+.hn-vid-title {
+  margin: 0;
+  padding-inline: 120px;
+  font-family: var(--hn-font-heading);
+  font-weight: 800;
+  font-size: clamp(28px, 2.8vw, 40px);
+  line-height: 1.1;
+  color: var(--hn-text);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.hn-vid-arrows {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: var(--hn-gutter);
+  display: flex;
+  gap: 8px;
+  transform: translateY(-50%);
+}
+
+.hn-vid-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 220ms ease;
+}
+
+.hn-vid-arrow-prev {
+  background: var(--hn-white);
+  border: 1px solid var(--hn-border-strong);
+  color: var(--hn-text);
+}
+
+.hn-vid-arrow-prev:hover {
+  background: var(--hn-offwhite);
+}
+
+.hn-vid-arrow-next {
+  background: var(--hn-blue);
+  border: 0;
+  color: var(--hn-white);
+}
+
+.hn-vid-arrow-next:hover {
+  background: var(--hn-blue-hover);
+}
+
+[dir="rtl"] .hn-vid-arrow svg {
+  transform: scaleX(-1);
+}
+
+.hn-vid-arrow:focus-visible,
+.hn-vid-toggle:focus-visible {
+  outline: 2px solid var(--hn-blue);
+  outline-offset: 3px;
+}
+
+.hn-vid-strip {
+  margin-top: 28px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.hn-vid-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.hn-vid-strip:focus-visible {
+  outline: 2px solid var(--hn-blue);
+  outline-offset: -2px;
+}
+
+.hn-vid-row {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  margin: 0;
+  padding: 0 20px;
+  list-style: none;
+}
+
+.hn-vid-card {
+  flex-shrink: 0;
+  width: clamp(200px, 18vw, 264px);
+  padding: 16px;
+  border-radius: 30px;
+  scroll-snap-align: center;
+}
+
+.hn-vid-inner {
+  position: relative;
+  aspect-ratio: 588 / 800;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--hn-text);
+}
+
+.hn-vid-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hn-vid-toggle {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.hn-vid-toggle:focus-visible {
+  outline-color: var(--hn-white);
+  outline-offset: -4px;
+}
+
+.hn-vid-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--hn-text);
+  box-shadow: 0 6px 18px rgba(17, 24, 80, 0.2);
+  transition: transform 220ms ease;
+}
+
+.hn-vid-play svg {
+  margin-inline-start: 3px;
+}
+
+.hn-vid-toggle:hover .hn-vid-play {
+  transform: scale(1.06);
+}
+
+@media (max-width: 759.98px) {
+  .hn-vid-header {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .hn-vid-title {
+    padding-inline: 0;
+  }
+
+  .hn-vid-arrows {
+    position: static;
+    transform: none;
+  }
+
+  .hn-vid-card {
+    width: 200px;
+  }
+}
+
 /* "Log in" stays available inside the menu on very narrow phones */
 @media (max-width: 359.98px) {
   .hn-mobile-login {
