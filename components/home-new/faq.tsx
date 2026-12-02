@@ -56,7 +56,7 @@ const NEWCOMER_QUESTIONS: QA[] = [
   },
   {
     q: "What if my English or French is very low?",
-    a: "That’s okay. Many volunteers are happy to help at any language level.",
+    a: "That’s okay. Many volunteers are happy to help at any language level. If you can’t speak any English yet, we recommend signing up for the Haven Language Program: 20 weeks of structured classes to give you a better foundation.",
   },
   {
     q: "How much does the Language Program cost?",
