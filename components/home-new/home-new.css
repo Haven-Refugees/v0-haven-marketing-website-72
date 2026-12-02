@@ -417,6 +417,212 @@
   }
 }
 
+/* Hero */
+.hn-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 720px;
+  padding-top: clamp(150px, 14vw, 200px);
+  padding-bottom: clamp(88px, 10vw, 140px);
+  color: var(--hn-white);
+  background-color: var(--hn-placeholder);
+  background-image:
+    linear-gradient(180deg, rgba(16, 14, 26, 0.5) 0px, rgba(16, 14, 26, 0) 260px),
+    linear-gradient(rgba(22, 20, 30, 0.42), rgba(22, 20, 30, 0.58)),
+    url("/images/home-new/hero-snow.jpg");
+  background-size: auto, auto, cover;
+  background-position: 0 0, 0 0, center 30%;
+  background-repeat: no-repeat;
+}
+
+.hn-hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: calc(920px + var(--hn-gutter) * 2);
+  text-align: center;
+}
+
+.hn-hero-pill {
+  margin: 0 0 36px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.18);
+  font-family: var(--hn-font-body);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.4;
+  white-space: nowrap;
+  color: var(--hn-white);
+}
+
+.hn-hero-pill-short {
+  display: none;
+}
+
+.hn-hero-title {
+  margin: 0;
+  font-family: var(--hn-font-heading);
+  font-weight: 700;
+  font-size: clamp(36px, 4.4vw, 60px);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--hn-white);
+  text-wrap: balance;
+}
+
+.hn-hero-mark-coral,
+.hn-hero-mark-purple {
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.12em;
+  text-underline-offset: 0.16em;
+  text-decoration-skip-ink: none;
+}
+
+.hn-hero-mark-coral {
+  text-decoration-color: var(--hn-coral);
+}
+
+.hn-hero-mark-purple {
+  text-decoration-color: var(--hn-purple);
+}
+
+.hn-hero-sub {
+  max-width: 32em;
+  margin: 28px 0 0;
+  font-family: var(--hn-font-body);
+  font-size: clamp(18px, 1.6vw, 22px);
+  line-height: 1.55;
+  color: var(--hn-white);
+  text-wrap: pretty;
+}
+
+.hn-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 44px;
+}
+
+.hn-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  padding: 0 32px;
+  border-radius: 9999px;
+  border: 1.5px solid transparent;
+  font-family: var(--hn-font-body);
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  transition:
+    background-color 220ms ease,
+    border-color 220ms ease,
+    color 220ms ease,
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.hn-hero-btn:focus-visible {
+  outline: 2px solid var(--hn-white);
+  outline-offset: 3px;
+}
+
+.hn-hero-btn-help {
+  background: var(--hn-white);
+  color: var(--hn-text);
+}
+
+.hn-hero-btn-need {
+  background: transparent;
+  border-color: var(--hn-white);
+  color: var(--hn-white);
+}
+
+.hn-hero-btn:hover,
+.hn-hero-btn:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.hn-hero-btn-help:hover,
+.hn-hero-btn-help:focus-visible {
+  background: var(--hn-coral);
+}
+
+.hn-hero-btn-need:hover,
+.hn-hero-btn-need:focus-visible {
+  background: var(--hn-purple);
+  border-color: var(--hn-purple);
+  color: var(--hn-text);
+}
+
+@media (max-width: 759.98px) {
+  .hn-hero {
+    display: block;
+    min-height: 0;
+    padding-top: 76px;
+    padding-bottom: 38px;
+    background-image:
+      linear-gradient(180deg, rgba(16, 14, 26, 0.36) 0px, rgba(16, 14, 26, 0) 260px),
+      linear-gradient(rgba(22, 20, 30, 0.18), rgba(22, 20, 30, 0.34)),
+      url("/images/home-new/hero-snow-mobile.jpg");
+    background-size: auto, auto, auto 110%;
+    background-position: 0 0, 0 0, 12% 0%;
+  }
+
+  .hn-hero-title {
+    order: 1;
+    font-size: 26px;
+    line-height: 1.35;
+  }
+
+  .hn-hero-mark-blue {
+    padding: 0 0.2em;
+    border-radius: 0.28em;
+    background: var(--hn-blue);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  .hn-hero-pill {
+    order: 2;
+    margin: 14px 0 0;
+    padding: 7px 11px;
+    font-size: 13px;
+  }
+
+  .hn-hero-pill-long {
+    display: none;
+  }
+
+  .hn-hero-pill-short {
+    display: inline;
+  }
+
+  .hn-hero-sub {
+    display: none;
+  }
+
+  .hn-hero-actions {
+    order: 3;
+    flex-direction: column;
+    align-self: stretch;
+    gap: 12px;
+    margin-top: 260px;
+  }
+
+  .hn-hero-btn {
+    min-height: 56px;
+    font-size: 18px;
+  }
+}
+
 /* "Log in" stays available inside the menu on very narrow phones */
 @media (max-width: 359.98px) {
   .hn-mobile-login {
@@ -443,5 +649,10 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  .hn-hero-btn:hover,
+  .hn-hero-btn:focus-visible {
+    transform: none;
   }
 }
