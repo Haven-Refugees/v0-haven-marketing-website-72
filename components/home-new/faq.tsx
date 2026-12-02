@@ -4,7 +4,7 @@ import { useRef, useState, type KeyboardEvent } from "react"
 import { ChevronDown } from "lucide-react"
 import { useTranslation } from "@/lib/i18n"
 
-type QA = { q: string; a: string }
+type QA = { q: string; a: string; link?: { label: string; href: string } }
 
 const VOLUNTEER_QUESTIONS: QA[] = [
   {
@@ -61,6 +61,7 @@ const NEWCOMER_QUESTIONS: QA[] = [
   {
     q: "How much does the Language Program cost?",
     a: "$2.50 to $7.50 per class, depending on your situation.",
+    link: { label: "You can sign up here.", href: "https://app.findhaven.org/" },
   },
 ]
 
@@ -83,7 +84,17 @@ function QuestionList({ items, id }: { items: QA[]; id?: string }) {
             <span>{t(item.q)}</span>
             <ChevronDown size={20} aria-hidden="true" className="hn-faq-chevron" />
           </summary>
-          <p className="hn-faq-a">{t(item.a)}</p>
+          <p className="hn-faq-a">
+            {t(item.a)}
+            {item.link && (
+              <>
+                {" "}
+                <a href={item.link.href} className="hn-faq-a-link">
+                  {t(item.link.label)}
+                </a>
+              </>
+            )}
+          </p>
         </details>
       ))}
     </div>

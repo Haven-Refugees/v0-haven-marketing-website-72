@@ -1965,6 +1965,23 @@
   border-color: var(--hn-text);
 }
 
+.hn-faq-a-link {
+  font-weight: 600;
+  color: var(--hn-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  border-radius: 3px;
+}
+
+.hn-faq-a-link:hover {
+  color: var(--hn-blue-hover);
+}
+
+.hn-faq-a-link:focus-visible {
+  outline: 2px solid var(--hn-blue);
+  outline-offset: 2px;
+}
+
 .hn-faq-all {
   display: inline-block;
   margin-top: 24px;
