@@ -470,14 +470,10 @@
   "No. Conversations happen in English or French, so you only need to speak one of them.": "نه. گفتگوها به انگلیسی یا فرانسوی انجام می‌شود، پس فقط کافی است یکی از آن‌ها را بلد باشید.",
   "What if we can’t understand each other?": "اگر حرف همدیگر را نفهمیم چه؟",
   "Speak slowly, use simple words and check in often. Patience matters more than perfect grammar, and Haven’s conversation guides have tips for keeping the conversation going.": "آهسته صحبت کنید، از کلمات ساده استفاده کنید و مرتب بپرسید. صبر از دستور زبان بی‌نقص مهم‌تر است و راهنماهای گفتگوی Haven نکته‌هایی برای ادامه گفتگو دارند.",
-  "Do I need to be a Canadian citizen?": "آیا باید شهروند کانادا باشم؟",
-  "Conversations happen by video call, and some matches also meet in person.": "گفتگوها از طریق تماس تصویری انجام می‌شود و برخی هم‌صحبت‌ها حضوری هم ملاقات می‌کنند.",
   "Does it cost anything to volunteer?": "آیا داوطلبی هزینه‌ای دارد؟",
-  "No. Haven is free for volunteers and newcomers.": "نه. Haven برای داوطلبان و تازه‌واردان رایگان است.",
   "Who can join Haven?": "چه کسانی می‌توانند به Haven بپیوندند؟",
   "Adults 18 or older who fled conflict and now live in Canada, including refugees, refugee claimants and arrivals under Canadian humanitarian programs.": "بزرگسالان ۱۸ سال به بالا که از جنگ و درگیری گریخته‌اند و اکنون در کانادا زندگی می‌کنند، از جمله پناهندگان، پناه‌جویان و کسانی که از طریق برنامه‌های بشردوستانه کانادا آمده‌اند.",
   "Who can see my profile?": "چه کسانی می‌توانند پروفایل مرا ببینند؟",
-  "Yes. Only classes have a small fee, to make sure students commit.": "بله. فقط کلاس‌ها هزینه کمی دارند تا دانش‌آموزان متعهد بمانند.",
   "That’s okay. Many volunteers are happy to help at any language level.": "اشکالی ندارد. بسیاری از داوطلبان با کمال میل در هر سطحی کمک می‌کنند.",
   "How much does the Language Program cost?": "برنامه زبان چقدر هزینه دارد؟",
   "$2.50 to $7.50 per class, depending on your situation.": "از ۲٫۵۰ تا ۷٫۵۰ دلار برای هر کلاس، بسته به شرایط شما.",
@@ -502,5 +498,9 @@
   "Full FAQ": "همه پرسش‌ها",
   "© 2026 Haven Refugees. Registered Canadian charity, CRA #758177547 RR 0001": "© 2026 Haven Refugees. موسسه خیریه ثبت‌شده کانادایی، CRA #758177547 RR 0001",
   "Questions? ": "پرسشی دارید؟ ",
-  "Haven on social media": "Haven در شبکه‌های اجتماعی"
+  "Haven on social media": "Haven در شبکه‌های اجتماعی",
+  "Yes! You can meet with refugees across the country.": "بله! می‌توانید با پناهندگان از سراسر کشور آشنا شوید.",
+  "No. Haven is free to join, and it’s free for refugees and Canadians to meet on Haven.": "خیر. عضویت در Haven رایگان است و آشنایی پناهندگان و کانادایی‌ها در Haven هم رایگان است.",
+  "Haven members can see your profile. You can choose to go invisible, so only the people you reach out to can see it.": "اعضای Haven می‌توانند پروفایل شما را ببینند. می‌توانید حالت نامرئی را انتخاب کنید تا فقط کسانی که با آن‌ها تماس می‌گیرید آن را ببینند.",
+  "Meeting with Canadian volunteers is free on Haven. We also have optional paid classes if you’d like more structured learning with professional teachers.": "دیدار با داوطلبان کانادایی در Haven رایگان است. اگر یادگیری ساختاریافته‌تری با معلمان حرفه‌ای بخواهید، کلاس‌های پولی اختیاری هم داریم."
 }

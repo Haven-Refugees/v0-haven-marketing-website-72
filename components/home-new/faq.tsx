@@ -32,16 +32,12 @@ const VOLUNTEER_QUESTIONS: QA[] = [
     a: "Speak slowly, use simple words and check in often. Patience matters more than perfect grammar, and Haven’s conversation guides have tips for keeping the conversation going.",
   },
   {
-    q: "Do I need to be a Canadian citizen?",
-    a: "[Add your policy, e.g. whether permanent residents and international students can volunteer.]",
-  },
-  {
     q: "Is Haven all online?",
-    a: "Conversations happen by video call, and some matches also meet in person.",
+    a: "Yes! You can meet with refugees across the country.",
   },
   {
     q: "Does it cost anything to volunteer?",
-    a: "No. Haven is free for volunteers and newcomers.",
+    a: "No. Haven is free to join, and it’s free for refugees and Canadians to meet on Haven.",
   },
 ]
 
@@ -52,11 +48,11 @@ const NEWCOMER_QUESTIONS: QA[] = [
   },
   {
     q: "Who can see my profile?",
-    a: "Every member verifies their ID before joining. [Add who can see a newcomer’s profile, and how to keep yours private.]",
+    a: "Haven members can see your profile. You can choose to go invisible, so only the people you reach out to can see it.",
   },
   {
     q: "Is Haven free?",
-    a: "Yes. Only classes have a small fee, to make sure students commit.",
+    a: "Meeting with Canadian volunteers is free on Haven. We also have optional paid classes if you’d like more structured learning with professional teachers.",
   },
   {
     q: "What if my English or French is very low?",
