@@ -36,6 +36,10 @@ function pushConsentUpdate(value: ConsentValue) {
   if (typeof window.fbq === "function") {
     window.fbq("consent", granted ? "grant" : "revoke")
   }
+
+  if (typeof window.oaiq === "function") {
+    window.oaiq("consent", granted)
+  }
 }
 
 export function CookieConsent() {

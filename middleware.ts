@@ -6,6 +6,12 @@ const FBC_COOKIE_MAX_AGE_SECONDS = 90 * 24 * 60 * 60
 
 const FBCLID_MAX_LENGTH = 512
 
+const OPPREF_COOKIE_NAME = "haven_oppref"
+const OPPREF_COOKIE_MAX_AGE_SECONDS = 30 * 24 * 60 * 60
+const OPPREF_MAX_LENGTH = 512
+// app.findhaven.org reads it at signup under /api; keep it out of /ingest.
+const OPPREF_COOKIE_PATH = "/api"
+
 function getRequestHost(request: NextRequest): string {
   const raw =
     request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? ""
@@ -39,6 +45,35 @@ function persistFbclid(
   })
 
   return response
+}
+
+function persistOppref(
+  request: NextRequest,
+  response: NextResponse,
+): NextResponse {
+  const oppref = request.nextUrl.searchParams.get("oppref")
+  if (!oppref || oppref.length > OPPREF_MAX_LENGTH) return response
+  if (request.cookies.get(OPPREF_COOKIE_NAME)?.value === oppref) return response
+
+  const host = getRequestHost(request)
+
+  response.cookies.set(OPPREF_COOKIE_NAME, oppref, {
+    ...(isHavenHostExactly(host) ? { domain: "findhaven.org" } : {}),
+    path: OPPREF_COOKIE_PATH,
+    maxAge: OPPREF_COOKIE_MAX_AGE_SECONDS,
+    httpOnly: true,
+    secure: true,
+    sameSite: "lax",
+  })
+
+  return response
+}
+
+function persistAdClickIds(
+  request: NextRequest,
+  response: NextResponse,
+): NextResponse {
+  return persistOppref(request, persistFbclid(request, response))
 }
 
 export function middleware(request: NextRequest) {
@@ -96,7 +131,7 @@ export function middleware(request: NextRequest) {
   if (pathnameHasLocale) {
     const requestHeaders = new Headers(request.headers)
     requestHeaders.set("x-locale", pathnameLocale)
-    return persistFbclid(
+    return persistAdClickIds(
       request,
       NextResponse.next({
         request: { headers: requestHeaders },
@@ -116,7 +151,7 @@ export function middleware(request: NextRequest) {
   // Redirect to the locale-prefixed path
   const newUrl = new URL(`/${locale}${pathname}`, request.url)
   newUrl.search = request.nextUrl.search
-  return persistFbclid(request, NextResponse.redirect(newUrl))
+  return persistAdClickIds(request, NextResponse.redirect(newUrl))
 }
 
 export const config = {
