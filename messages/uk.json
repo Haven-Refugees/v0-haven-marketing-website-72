@@ -423,7 +423,6 @@
   "Favourite shows": "Улюблені серіали",
   "{340 newcomers} are waiting to meet a volunteer right now.": "{340 новоприбулих} зараз чекають на зустріч із волонтером.",
   "Become a volunteer": "Стати волонтером",
-  "Testimonials coming soon": "Відгуки незабаром",
   "Classes and conversations": "Заняття та розмови",
   "Online classes with professional teachers, plus weekly conversations with Canadian volunteers.": "Онлайн-заняття з професійними викладачами, а також щотижневі розмови з канадськими волонтерами.",
   "Individual and small-group classes (max 4 students)": "Індивідуальні заняття та заняття в малих групах (до 4 учнів)",
@@ -504,5 +503,12 @@
   "Meeting with Canadian volunteers is free on Haven. We also have optional paid classes if you’d like more structured learning with professional teachers.": "Зустрічі з канадськими волонтерами на Haven безкоштовні. Також є необов’язкові платні заняття, якщо ви хочете більш структурованого навчання з професійними викладачами.",
   "That’s okay. Many volunteers are happy to help at any language level. If you can’t speak any English yet, we recommend signing up for the Haven Language Program: 20 weeks of structured classes to give you a better foundation.": "Нічого страшного. Багато волонтерів охоче допомагають на будь-якому рівні. Якщо ви ще зовсім не говорите англійською, радимо записатися на мовну програму Haven: 20 тижнів структурованих занять, щоб закласти міцнішу основу.",
   "You can sign up here.": "Записатися можна тут.",
-  "Join": "Приєднатися"
+  "Join": "Приєднатися",
+  "“I had no expectations at all. I’ve never dealt with refugees before, so I was totally open. I’ve been surprised by how easy it is to chat with them — it’s truly appreciated.”": "«У мене не було жодних очікувань. Я ніколи раніше не спілкувалася з біженцями, тож була повністю відкритою. Мене здивувало, як легко з ними розмовляти — і це справді цінують».",
+  "“What my refugee partners and I talk about is just regular day-to-day stuff… ‘What were you up to today? How was your day at work?’ And that conversation will be different each time because every day is different.”": "«Ми з моїми партнерами-біженцями говоримо про звичайні повсякденні речі… “Що ти сьогодні робив? Як минув день на роботі?” І щоразу розмова інша, бо кожен день інший».",
+  "volunteer in Toronto": "волонтерка в Торонто",
+  "volunteer": "волонтер",
+  "hover to read": "наведіть, щоб прочитати",
+  "Show {name}’s story": "Показати історію: {name}",
+  "Volunteer stories": "Історії волонтерів"
 }

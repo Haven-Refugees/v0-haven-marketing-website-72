@@ -423,7 +423,6 @@
   "Favourite shows": "سریال‌های مورد علاقه",
   "{340 newcomers} are waiting to meet a volunteer right now.": "{۳۴۰ تازه‌وارد} همین حالا منتظر ملاقات با یک داوطلب هستند.",
   "Become a volunteer": "داوطلب شوید",
-  "Testimonials coming soon": "نظرات به‌زودی",
   "Classes and conversations": "کلاس‌ها و گفتگوها",
   "Online classes with professional teachers, plus weekly conversations with Canadian volunteers.": "کلاس‌های آنلاین با معلمان حرفه‌ای، به‌علاوه گفتگوهای هفتگی با داوطلبان کانادایی.",
   "Individual and small-group classes (max 4 students)": "کلاس‌های انفرادی و گروه‌های کوچک (حداکثر ۴ دانش‌آموز)",
@@ -504,5 +503,12 @@
   "Meeting with Canadian volunteers is free on Haven. We also have optional paid classes if you’d like more structured learning with professional teachers.": "دیدار با داوطلبان کانادایی در Haven رایگان است. اگر یادگیری ساختاریافته‌تری با معلمان حرفه‌ای بخواهید، کلاس‌های پولی اختیاری هم داریم.",
   "That’s okay. Many volunteers are happy to help at any language level. If you can’t speak any English yet, we recommend signing up for the Haven Language Program: 20 weeks of structured classes to give you a better foundation.": "اشکالی ندارد. بسیاری از داوطلبان با هر سطح زبانی با کمال میل کمک می‌کنند. اگر هنوز اصلاً انگلیسی صحبت نمی‌کنید، پیشنهاد می‌کنیم در برنامه زبان Haven ثبت‌نام کنید: ۲۰ هفته کلاس ساختاریافته برای ساختن پایه‌ای بهتر.",
   "You can sign up here.": "می‌توانید از اینجا ثبت‌نام کنید.",
-  "Join": "عضویت"
+  "Join": "عضویت",
+  "“I had no expectations at all. I’ve never dealt with refugees before, so I was totally open. I’ve been surprised by how easy it is to chat with them — it’s truly appreciated.”": "«هیچ انتظاری نداشتم. قبلاً هرگز با پناهندگان سروکار نداشتم، پس کاملاً پذیرا بودم. از اینکه گفتگو با آن‌ها این‌قدر آسان است شگفت‌زده شدم — و واقعاً قدردانی می‌کنند.»",
+  "“What my refugee partners and I talk about is just regular day-to-day stuff… ‘What were you up to today? How was your day at work?’ And that conversation will be different each time because every day is different.”": "«من و شرکای پناهنده‌ام درباره چیزهای معمولی روزمره حرف می‌زنیم… \"امروز چه کار کردی؟ روزت سر کار چطور بود؟\" و هر بار گفتگو فرق می‌کند، چون هر روز متفاوت است.»",
+  "volunteer in Toronto": "داوطلب در تورنتو",
+  "volunteer": "داوطلب",
+  "hover to read": "برای خواندن نشانگر را نگه دارید",
+  "Show {name}’s story": "نمایش داستان {name}",
+  "Volunteer stories": "داستان‌های داوطلبان"
 }

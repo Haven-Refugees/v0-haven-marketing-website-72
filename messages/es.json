@@ -423,7 +423,6 @@
   "Favourite shows": "Series favoritas",
   "{340 newcomers} are waiting to meet a volunteer right now.": "{340 recién llegados} están esperando conocer a un voluntario ahora mismo.",
   "Become a volunteer": "Hazte voluntario",
-  "Testimonials coming soon": "Testimonios próximamente",
   "Classes and conversations": "Clases y conversaciones",
   "Online classes with professional teachers, plus weekly conversations with Canadian volunteers.": "Clases en línea con profesores profesionales, además de conversaciones semanales con voluntarios canadienses.",
   "Individual and small-group classes (max 4 students)": "Clases individuales y en grupos pequeños (máx. 4 estudiantes)",
@@ -504,5 +503,12 @@
   "Meeting with Canadian volunteers is free on Haven. We also have optional paid classes if you’d like more structured learning with professional teachers.": "Conocer a voluntarios canadienses es gratis en Haven. También tenemos clases de pago opcionales si quieres un aprendizaje más estructurado con profesores profesionales.",
   "That’s okay. Many volunteers are happy to help at any language level. If you can’t speak any English yet, we recommend signing up for the Haven Language Program: 20 weeks of structured classes to give you a better foundation.": "No pasa nada. Muchos voluntarios están felices de ayudar en cualquier nivel. Si todavía no hablas nada de inglés, te recomendamos inscribirte en el Programa de Idiomas de Haven: 20 semanas de clases estructuradas para darte una mejor base.",
   "You can sign up here.": "Puedes inscribirte aquí.",
-  "Join": "Unirse"
+  "Join": "Unirse",
+  "“I had no expectations at all. I’ve never dealt with refugees before, so I was totally open. I’ve been surprised by how easy it is to chat with them — it’s truly appreciated.”": "«No tenía ninguna expectativa. Nunca había tratado con personas refugiadas, así que estaba totalmente abierta. Me ha sorprendido lo fácil que es conversar con ellas, y lo agradecen de verdad.»",
+  "“What my refugee partners and I talk about is just regular day-to-day stuff… ‘What were you up to today? How was your day at work?’ And that conversation will be different each time because every day is different.”": "«Con mis compañeros refugiados hablamos de cosas normales del día a día… “¿Qué hiciste hoy? ¿Qué tal te fue en el trabajo?”. Y cada conversación es distinta, porque cada día es distinto.»",
+  "volunteer in Toronto": "voluntaria en Toronto",
+  "volunteer": "voluntario",
+  "hover to read": "pasa el cursor para leer",
+  "Show {name}’s story": "Ver la historia de {name}",
+  "Volunteer stories": "Historias de voluntarios"
 }

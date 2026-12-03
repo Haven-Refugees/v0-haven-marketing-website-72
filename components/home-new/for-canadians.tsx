@@ -14,6 +14,7 @@ import {
   type LucideProps,
 } from "lucide-react"
 import { useTranslation } from "@/lib/i18n"
+import { HomeNewTestimonials } from "./testimonials"
 
 type Point = {
   icon: ComponentType<LucideProps>
@@ -132,9 +133,7 @@ export function HomeNewForCanadians() {
           </a>
         </div>
 
-        <div className="hn-ca-testimonials">
-          <p>{t("Testimonials coming soon")}</p>
-        </div>
+        <HomeNewTestimonials />
       </div>
     </section>
   )

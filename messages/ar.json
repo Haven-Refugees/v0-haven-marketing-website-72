@@ -423,7 +423,6 @@
   "Favourite shows": "البرامج المفضلة",
   "{340 newcomers} are waiting to meet a volunteer right now.": "{340 من القادمين الجدد} ينتظرون لقاء متطوع الآن.",
   "Become a volunteer": "كن متطوعًا",
-  "Testimonials coming soon": "الشهادات قريبًا",
   "Classes and conversations": "دروس ومحادثات",
   "Online classes with professional teachers, plus weekly conversations with Canadian volunteers.": "دروس عبر الإنترنت مع معلمين محترفين، إضافة إلى محادثات أسبوعية مع متطوعين كنديين.",
   "Individual and small-group classes (max 4 students)": "دروس فردية وفي مجموعات صغيرة (4 طلاب كحد أقصى)",
@@ -504,5 +503,12 @@
   "Meeting with Canadian volunteers is free on Haven. We also have optional paid classes if you’d like more structured learning with professional teachers.": "لقاء المتطوعين الكنديين مجاني على Haven. ولدينا أيضًا دروس اختيارية مدفوعة إذا أردت تعلّمًا أكثر تنظيمًا مع معلمين محترفين.",
   "That’s okay. Many volunteers are happy to help at any language level. If you can’t speak any English yet, we recommend signing up for the Haven Language Program: 20 weeks of structured classes to give you a better foundation.": "لا بأس. كثير من المتطوعين يسعدهم المساعدة في أي مستوى لغوي. وإذا كنت لا تتحدث الإنجليزية بعد، ننصحك بالتسجيل في برنامج Haven اللغوي: 20 أسبوعًا من الدروس المنظمة لتمنحك أساسًا أفضل.",
   "You can sign up here.": "يمكنك التسجيل من هنا.",
-  "Join": "انضم"
+  "Join": "انضم",
+  "“I had no expectations at all. I’ve never dealt with refugees before, so I was totally open. I’ve been surprised by how easy it is to chat with them — it’s truly appreciated.”": "«لم تكن لديّ أي توقعات على الإطلاق. لم أتعامل مع لاجئين من قبل، فكنت منفتحة تمامًا. فاجأني كم هو سهل التحدث معهم — وهذا محل تقدير حقيقي.»",
+  "“What my refugee partners and I talk about is just regular day-to-day stuff… ‘What were you up to today? How was your day at work?’ And that conversation will be different each time because every day is different.”": "«ما نتحدث عنه أنا وشركائي من اللاجئين هو أمور الحياة اليومية العادية… \"ماذا فعلت اليوم؟ كيف كان يومك في العمل؟\" وكل محادثة تختلف عن الأخرى لأن كل يوم مختلف.»",
+  "volunteer in Toronto": "متطوعة في تورونتو",
+  "volunteer": "متطوع",
+  "hover to read": "مرّر المؤشر للقراءة",
+  "Show {name}’s story": "اعرض قصة {name}",
+  "Volunteer stories": "قصص المتطوعين"
 }
