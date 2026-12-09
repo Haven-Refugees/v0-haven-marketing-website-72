@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useState, type CSSProperties } from "react"
+import { useEffect, useRef, useState, type CSSProperties } from "react"
 import { useTranslation } from "@/lib/i18n"
 
 type Testimonial = {
@@ -33,6 +33,7 @@ const TESTIMONIALS: Testimonial[] = [
 const DESKTOP_QUERY = "(min-width: 760px)"
 const DESKTOP_INTERVAL = 7000
 const PHONE_INTERVAL = 40000
+const SWIPE_THRESHOLD = 40
 
 function useMediaQuery(query: string) {
   const [matches, setMatches] = useState(false)
@@ -58,7 +59,9 @@ function usePageVisible() {
 }
 
 export function HomeNewTestimonials() {
-  const { t } = useTranslation()
+  const { t, locale } = useTranslation()
+  const isRtl = locale === "ar" || locale === "fa"
+  const swipeStart = useRef<{ x: number; y: number } | null>(null)
   const [active, setActive] = useState(0)
   const [hovered, setHovered] = useState(false)
   const [focused, setFocused] = useState(false)
@@ -148,7 +151,25 @@ export function HomeNewTestimonials() {
       </div>
 
       <div className="hn-tst-phone">
-        <div className="hn-tst-stack">
+        <div
+          className="hn-tst-stack hn-tst-swipe"
+          onPointerDown={(e) => {
+            swipeStart.current = { x: e.clientX, y: e.clientY }
+          }}
+          onPointerUp={(e) => {
+            const start = swipeStart.current
+            swipeStart.current = null
+            if (!start) return
+            const dx = e.clientX - start.x
+            const dy = e.clientY - start.y
+            if (Math.abs(dx) < SWIPE_THRESHOLD || Math.abs(dx) < Math.abs(dy)) return
+            const step = (dx < 0 ? 1 : -1) * (isRtl ? -1 : 1)
+            setActive((i) => (i + step + TESTIMONIALS.length) % TESTIMONIALS.length)
+          }}
+          onPointerCancel={() => {
+            swipeStart.current = null
+          }}
+        >
           {TESTIMONIALS.map((item, i) => {
             const current = i === active
             return (

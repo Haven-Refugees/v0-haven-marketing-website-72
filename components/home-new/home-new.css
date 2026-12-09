@@ -2880,6 +2880,12 @@
     z-index: 1;
   }
 
+  .hn-tst-swipe {
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
   .hn-tst-row-img {
     flex-shrink: 0;
     width: 72px;
