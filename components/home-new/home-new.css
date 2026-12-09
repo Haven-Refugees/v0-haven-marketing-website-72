@@ -582,6 +582,11 @@
     line-height: 1.35;
   }
 
+  .hn-hero-mark-coral,
+  .hn-hero-mark-purple {
+    text-decoration-line: none;
+  }
+
   .hn-hero-mark-blue {
     padding: 0 0.2em;
     border-radius: 0.28em;
@@ -2566,10 +2571,21 @@
   }
 
   .hn-foot-nav {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
     width: 100%;
+  }
+
+  .hn-foot-nav .hn-foot-links {
+    gap: 2px;
+    margin-top: 8px;
+  }
+
+  .hn-foot-nav .hn-foot-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
   }
 
   .hn-foot-bottom {
@@ -2875,6 +2891,12 @@
     z-index: 1;
   }
 
+  .hn-tst-swipe {
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
   .hn-tst-row-img {
     flex-shrink: 0;
     width: 72px;
@@ -2945,6 +2967,16 @@
 .hn-mobile-login,
 .hn-mobile .hn-btn-join {
   white-space: nowrap;
+  }
+
+/* On phones "Join Haven" stays blue; only the desktop header swaps button colours on scroll */
+.hn-header .hn-mobile .hn-btn.hn-btn-join {
+  background: var(--hn-blue);
+  color: var(--hn-white);
+}
+
+.hn-header .hn-mobile .hn-btn.hn-btn-join:hover {
+  background: var(--hn-blue-hover);
 }
 
 @keyframes hn-panel-in {
