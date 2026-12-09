@@ -1,29 +1,32 @@
-import { Header } from "@/components/header"
-import { HeroSection } from "@/components/hero-section"
-import { SectionNewcomers } from "@/components/section-newcomers"
-import { SectionCanadians } from "@/components/section-canadians"
-import { HowItWorks } from "@/components/how-it-works"
-import { SectionCommunity } from "@/components/section-community"
-import { Testimonials } from "@/components/testimonials"
-import { TeamSection } from "@/components/team-section"
-import { FaqSection } from "@/components/faq-section"
-import { Footer } from "@/components/footer"
+import { HomeNewHeader } from "@/components/home-new/header"
+import { HomeNewHero } from "@/components/home-new/hero"
+import { HomeNewTrustBand } from "@/components/home-new/trust-band"
+import { HomeNewHowItWorks } from "@/components/home-new/how-it-works"
+import { HomeNewForCanadians } from "@/components/home-new/for-canadians"
+import { HomeNewForNewcomers } from "@/components/home-new/for-newcomers"
+import { HomeNewVideos } from "@/components/home-new/videos"
+import { HomeNewFaq } from "@/components/home-new/faq"
+import { HomeNewVision } from "@/components/home-new/vision"
+import { HomeNewClosingCta } from "@/components/home-new/closing-cta"
+import { HomeNewFooter } from "@/components/home-new/footer"
+import "@/components/home-new/home-new.css"
 
 export default function HomePage() {
   return (
-    <>
-      <Header />
+    <div className="hn">
+      <HomeNewHeader />
       <main>
-        <HeroSection />
-        <SectionNewcomers />
-        <SectionCanadians />
-        <HowItWorks />
-        <SectionCommunity />
-        <Testimonials />
-        <TeamSection />
-        <FaqSection />
+        <HomeNewHero />
+        <HomeNewTrustBand />
+        <HomeNewHowItWorks />
+        <HomeNewForCanadians />
+        <HomeNewForNewcomers />
+        <HomeNewVideos />
+        <HomeNewFaq />
+        <HomeNewVision />
+        <HomeNewClosingCta />
       </main>
-      <Footer />
-    </>
+      <HomeNewFooter />
+    </div>
   )
 }
