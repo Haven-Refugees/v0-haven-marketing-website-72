@@ -18,7 +18,7 @@ const LOGIN_URL = "https://app.findhaven.org/login"
 const SIGNUP_URL = "https://app.findhaven.org/signup"
 
 export function HomeNewHeader() {
-  const { t, link } = useTranslation()
+  const { t, link, locale } = useTranslation()
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
   const [compact, setCompact] = useState(0)
@@ -81,7 +81,7 @@ export function HomeNewHeader() {
   return (
     <header className="hn-header" data-solid={solid} data-compact={compact}>
       <div ref={barRef} className="hn-container hn-header-bar">
-        <a ref={logoRef} href={link("/home-new")} className="hn-logo hn-focus" aria-label={t("Haven home")}>
+        <a ref={logoRef} href={`/${locale}`} className="hn-logo hn-focus" aria-label={t("Haven home")}>
           <img
             src="/images/home-new/haven-logo-white.png"
             alt=""
@@ -214,7 +214,7 @@ function LanguageMenu() {
           {locales.map((loc) => (
             <li key={loc}>
               <a
-                href={`/${loc}/home-new`}
+                href={`/${loc}`}
                 hrefLang={loc}
                 lang={loc}
                 className="hn-lang-option"
