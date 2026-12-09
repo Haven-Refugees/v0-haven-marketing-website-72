@@ -582,6 +582,11 @@
     line-height: 1.35;
   }
 
+  .hn-hero-mark-coral,
+  .hn-hero-mark-purple {
+    text-decoration-line: none;
+  }
+
   .hn-hero-mark-blue {
     padding: 0 0.2em;
     border-radius: 0.28em;
