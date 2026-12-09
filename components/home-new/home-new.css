@@ -2950,6 +2950,16 @@
 .hn-mobile-login,
 .hn-mobile .hn-btn-join {
   white-space: nowrap;
+  }
+
+/* On phones "Join Haven" stays blue; only the desktop header swaps button colours on scroll */
+.hn-header .hn-mobile .hn-btn.hn-btn-join {
+  background: var(--hn-blue);
+  color: var(--hn-white);
+}
+
+.hn-header .hn-mobile .hn-btn.hn-btn-join:hover {
+  background: var(--hn-blue-hover);
 }
 
 @keyframes hn-panel-in {
