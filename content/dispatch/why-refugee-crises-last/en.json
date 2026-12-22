@@ -1,0 +1,87 @@
+{
+  "title": "Why refugee crises last much longer than anyone expects",
+  "summary": "Wars are getting longer, and so is displacement. Why a refugee system built on the word “temporary” leaves people without support.",
+  "excerpt": "Wars are getting longer, and so is displacement. Why a refugee system built on the word “temporary” leaves people without support.",
+  "photoAlt": "A long empty road through a desert valley",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "When do refugee crises end? Make a guess. Then multiply it by five."
+    },
+    {
+      "type": "quote",
+      "text": "“The war is going to be settled. I’ll get them both. I know Zelensky, I know Putin. It’ll be done within 24 hours, you watch.”",
+      "attribution": "Donald Trump on the war in Ukraine, before his re-election ([CNN fact check](https://www.cnn.com/2025/04/25/politics/fact-check-trump-ukraine-war))"
+    },
+    {
+      "type": "paragraph",
+      "text": "That turned out to be a lot harder in practice. A [summit in Alaska](https://www.latimes.com/opinion/story/2025-09-18/la-oe-calmes-russia) between Trump and Putin, with zero Ukrainian representation, made some people hopeful about an end to the conflict. There were similar efforts to end other conflicts, including negotiations between Israel and Hamas over the war in Gaza."
+    },
+    {
+      "type": "paragraph",
+      "text": "But the diplomacy fell apart. In Ukraine, Russia scaled up attacks rather than winding down. Following Israel’s [attack](https://www.cbc.ca/news/livestory/trump-says-doha-strike-on-hamas-does-not-advance-u-s-israel-goals-as-canada-world-leaders-condemn-attack-9.6895308) on Hamas negotiators in Qatar, and Hamas’s [refusal](https://www.theguardian.com/world/2025/aug/18/hamas-gaza-proposed-ceasefire-hostage-release-deal-israel) to release all remaining hostages, ceasefire talks for Gaza stopped indefinitely."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "So, when do refugee crises actually end?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wars are getting longer. The average civil war once lasted one to two years; now, civil wars typically last more than 10 years, with [many dragging on for decades](https://www.amacad.org/publication/daedalus/civil-war-current-international-system). That means refugee crises are getting longer as well."
+        },
+        {
+          "type": "paragraph",
+          "text": "The refugee system was built on the word “temporary.” Temporary problems required temporary solutions. But the word temporary can be dangerous, because it sets an expected timeline for help that doesn’t match the timeline for need."
+        },
+        {
+          "type": "paragraph",
+          "text": "We’ve seen this with Ukrainian refugees in Canada. We created a temporary visa program for Ukrainians to come to Canada. Then we cut their access to most resettlement services, including language classes. But the need is still there."
+        },
+        {
+          "type": "why",
+          "text": "So, when will the war in Ukraine end? The Canadian government took a guess, got it wrong, and now Ukrainians and their Canadian host communities are paying the price."
+        }
+      ]
+    },
+    {
+      "heading": "Canada’s favourite refugee success story",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For nearly 30 years, the Hadhad family made and shipped their specialty treats across the Middle East and Europe. In 2012, their chocolate factory in Damascus was destroyed in a bombing, forcing them to flee Syria. When they were invited to Canada, they rebuilt their family tradition as [Peace by Chocolate](http://peacebychocolate.ca/)."
+        },
+        {
+          "type": "paragraph",
+          "text": "From a small kitchen in Antigonish, Nova Scotia, they grew into a global brand built on one belief: peace is a choice. Peace may be a big goal, but sometimes it starts with small things, like conversations and community."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ready to start one? Here’s [the guide](https://findhaven.notion.site/Your-First-Chat-Introductions-and-Learning-Goals-1e6d71ffaf6e81278916f8440457d262) for your first conversation on Haven."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "CNN: fact check on ending the war in Ukraine",
+      "url": "https://www.cnn.com/2025/04/25/politics/fact-check-trump-ukraine-war"
+    },
+    {
+      "label": "Los Angeles Times: after the Alaska summit",
+      "url": "https://www.latimes.com/opinion/story/2025-09-18/la-oe-calmes-russia"
+    },
+    {
+      "label": "CBC News: the strike on Hamas negotiators in Doha",
+      "url": "https://www.cbc.ca/news/livestory/trump-says-doha-strike-on-hamas-does-not-advance-u-s-israel-goals-as-canada-world-leaders-condemn-attack-9.6895308"
+    },
+    {
+      "label": "The Guardian: Gaza ceasefire proposal",
+      "url": "https://www.theguardian.com/world/2025/aug/18/hamas-gaza-proposed-ceasefire-hostage-release-deal-israel"
+    },
+    {
+      "label": "American Academy of Arts and Sciences: civil war in the current international system",
+      "url": "https://www.amacad.org/publication/daedalus/civil-war-current-international-system"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-11",
+  "topic": "in-canada",
+  "readingMinutes": 4,
+  "photo": "parliament-hill.jpg",
+  "photoCredit": "Benoit Debaix on Unsplash",
+  "photoPosition": {
+    "desktop": "center 22%",
+    "phone": "center 30%",
+    "card": "center center",
+    "cardPhone": "center center"
+  },
+  "related": [
+    "canada-more-immigrants-to-fewer",
+    "refugee-claims-down-63-percent",
+    "what-canadians-think-immigration-refugees"
+  ],
+  "draft": false,
+  "shareImage": "share-image-november-2026.png"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-01",
+  "topic": "haven-updates",
+  "readingMinutes": 3,
+  "photo": "video-call.jpg",
+  "photoCredit": "Visuals on Unsplash",
+  "photoPosition": {
+    "desktop": "center center",
+    "phone": "center center",
+    "card": "center center",
+    "cardPhone": "center center"
+  },
+  "related": [
+    "what-is-a-clb-level",
+    "canada-immigration-levels-plan-2027-2029",
+    "canada-more-immigrants-to-fewer"
+  ],
+  "draft": false
+}

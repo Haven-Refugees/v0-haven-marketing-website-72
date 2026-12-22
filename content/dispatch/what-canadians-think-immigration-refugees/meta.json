@@ -1,0 +1,19 @@
+{
+  "date": "2025-10",
+  "topic": "in-canada",
+  "readingMinutes": 2,
+  "photo": "toronto-street.jpg",
+  "photoCredit": "Juan Rojas on Unsplash",
+  "photoPosition": {
+    "desktop": "center 22%",
+    "phone": "center 30%",
+    "card": "center 35%",
+    "cardPhone": "center 35%"
+  },
+  "related": [
+    "canada-immigration-levels-plan-2027-2029",
+    "canada-more-immigrants-to-fewer",
+    "refugee-claims-down-63-percent"
+  ],
+  "draft": true
+}

@@ -1,0 +1,112 @@
+{
+  "title": "Lebanon’s displacement crisis and Canada’s 30,000 asylum letters",
+  "summary": "One in five people in Lebanon has been forced from their home. Plus what Bill C-12 means for claimants in Canada, and what aid cuts are doing to Rohingya refugee camps.",
+  "excerpt": "One in five people in Lebanon has been forced from their home. Plus what Bill C-12 means for claimants here, and what aid cuts are doing to Rohingya camps.",
+  "photoAlt": "Aerial view of Beirut’s coastline and Pigeon Rocks",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Here’s what’s front-page news (Lebanon), what’s quietly happening here at home, and the internationally invisible consequences of a gutted humanitarian system on refugee camps."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Lebanon: one million displaced in six weeks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In Lebanon right now, one in five people has been forced from their home."
+        },
+        {
+          "type": "paragraph",
+          "text": "Among the displaced are Syrian refugees who had already fled to Lebanon years ago, now forced to run a second time. Over [280,000 people](https://www.unhcr.ca/news/unhcrs-salih-urges-civilian-protection-and-sustained-support-as-escalation-in-lebanon-continues/) have crossed back into Syria since March, including around 44,000 Lebanese. That is a sentence worth sitting with: people are fleeing into Syria for safety."
+        },
+        {
+          "type": "paragraph",
+          "text": "There’s a risk of a [long-term Israeli occupation of southern Lebanon](https://theconversation.com/israeli-threats-to-occupy-or-annex-south-lebanon-dust-off-a-decades-old-playbook-279704). If that happened, we’d see more refugees moving further from home as they seek permanent resettlement options."
+        },
+        {
+          "type": "why",
+          "text": "Lebanon’s crisis is moving fast. Government shelters are full, international funding is stretched, and the conflict has no clear end in sight. If it continues, this humanitarian crisis has a strong chance of becoming international, particularly as the large global Lebanese diaspora steps in to help."
+        }
+      ]
+    },
+    {
+      "heading": "Canada’s asylum crackdown: 30,000 letters and the risk of getting it wrong",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Canada’s refugee backlog is real. With [nearly 300,000 outstanding claims](https://cdhowe.org/publication/canada-has-a-hidden-asylum-policy-problem/) and a system straining under their weight, something had to give."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ottawa passed Bill C-12, tightening how and when people can apply for asylum, barring claimants who waited more than a year to file, or who crossed irregularly from the U.S. without claiming within 14 days. The practical result: [30,000 refugee claimants](https://www.cbc.ca/news/politics/immigration-thirty-thousand-ineligible-asylum-9.7158489) are receiving letters telling them they may no longer be eligible for a hearing. Some are being told to leave Canada immediately."
+        },
+        {
+          "type": "paragraph",
+          "text": "The government’s goal is not wrong. A system that takes years to process claims needs fixing, and Canadians have legitimate reasons to want that. But the risk of moving fast is that you get it wrong."
+        },
+        {
+          "type": "quote",
+          "text": "“It’s very different to state your case and explain the risk that you face, and your personal circumstances on paper, as opposed to in front of a decision-maker.”",
+          "attribution": "Adam Sadinsky, Canadian Association of Refugee Lawyers"
+        },
+        {
+          "type": "paragraph",
+          "text": "Refugee claims are not simple paperwork problems. They are stories told by people who have been through things most of us can barely imagine: complicated, unplanned, sometimes inconsistent, and almost always better understood in person than on a form."
+        },
+        {
+          "type": "why",
+          "text": "Canada needs a refugee system that works. Sweeping restrictions on who can claim asylum, and how, will inevitably mean getting many cases wrong at scale. Are we fixing this system, or just making it harder to access?"
+        }
+      ]
+    },
+    {
+      "heading": "The Rohingya: when the humanitarian system stops working",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the camps of southeastern Bangladesh, [more than a million Rohingya refugees](https://www.theglobeandmail.com/world/article-us-aid-cuts-rohingya-refugee-camps/) have been living in temporary shelters for years, some for nearly a decade. When Donald Trump shut down USAID, those camps lost a critical source of funding. Canada and the EU are now among the only significant funders left."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first thing to go was trash collection. Garbage piles up in streets, clogs waterways, spreads infection. More sick people overwhelm the remaining clinics, which cut hours, which pushes patients toward unlicensed doctors charging fees refugees can’t afford. Then came the schools. UNICEF alone has shuttered thousands of classrooms in the past year, leaving hundreds of thousands of children with nowhere to go. More than half the camp population is under 18."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is what the collapse of a humanitarian system actually looks like. Not a dramatic moment, but a slow unravelling."
+        },
+        {
+          "type": "why",
+          "text": "The Rohingya crisis doesn’t make front pages anymore. It’s been going on too long, in a place too far away, involving a people with too little political weight. That invisibility is part of the problem, and part of why the funding keeps shrinking."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here in Canada, one organization to support is the [Rohingya Centre of Canada](https://www.rohingyacentre.ca/) in Kitchener, Ontario."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "UNHCR Canada: escalation in Lebanon",
+      "url": "https://www.unhcr.ca/news/unhcrs-salih-urges-civilian-protection-and-sustained-support-as-escalation-in-lebanon-continues/"
+    },
+    {
+      "label": "The Conversation: threats to occupy southern Lebanon",
+      "url": "https://theconversation.com/israeli-threats-to-occupy-or-annex-south-lebanon-dust-off-a-decades-old-playbook-279704"
+    },
+    {
+      "label": "C.D. Howe Institute: Canada’s asylum backlog",
+      "url": "https://cdhowe.org/publication/canada-has-a-hidden-asylum-policy-problem/"
+    },
+    {
+      "label": "CBC News: 30,000 claimants told they may be ineligible",
+      "url": "https://www.cbc.ca/news/politics/immigration-thirty-thousand-ineligible-asylum-9.7158489"
+    },
+    {
+      "label": "The Globe and Mail: aid cuts and the Rohingya camps",
+      "url": "https://www.theglobeandmail.com/world/article-us-aid-cuts-rohingya-refugee-camps/"
+    }
+  ]
+}

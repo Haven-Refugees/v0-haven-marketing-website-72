@@ -1,0 +1,112 @@
+{
+  "title": "Refugee claims in Canada are down 63%. Here’s what that number misses",
+  "summary": "Fewer new claims doesn’t mean fewer people who need support. Plus a fake deportation deadline in South Africa and a U.S. Supreme Court ruling on TPS.",
+  "excerpt": "Fewer new claims doesn’t mean fewer people who need support. Plus a fake deportation deadline in South Africa and a U.S. Supreme Court ruling on TPS.",
+  "photoAlt": "Hands signing paperwork on a table",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A policy shift in Canada, a fake government notice in South Africa and a Supreme Court ruling in the U.S. Different countries, different systems, same underlying story: help for refugees is getting more and more limited."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fewer claims. Same number of people already here.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Refugee protection claims in Canada dropped 63% so far in 2026, [compared with the same stretch in 2024](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/statistics-open-data/immigration-stats/asylum-claims.html). Claims from people already in Canada on temporary visas fell even further, down 84% in April alone. IRCC points to a mix of causes, including a partial visa requirement for Mexican nationals and changes tied to the Safe Third Country Agreement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Read a headline like that and it sounds like one thing: fewer refugees. That’s not quite it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Canada’s asylum system isn’t shrinking the number of people it’s protecting. It’s seeing fewer new claims come in. The people already granted protection haven’t gone anywhere. Canada’s own 2026–2028 immigration plan sets aside room to move roughly 115,000 protected persons already in the country toward permanent residence. They’re people with recognized status, building a life here, right now."
+        },
+        {
+          "type": "why",
+          "text": "Building a life here still runs into the same wall it always has: English. Not the English of a citizenship test, but the English of a job interview, a parent-teacher meeting, a landlord conversation, a first real friendship with a Canadian. That’s the part that doesn’t show up in a claims chart."
+        }
+      ]
+    },
+    {
+      "heading": "A fake deadline. A real danger.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In South Africa, anti-migrant groups declared their own deadline, [June 30](https://www.aljazeera.com/news/2026/6/30/migrants-in-south-africa-fear-violence-ahead-of-june-30-deadline), for undocumented foreign nationals to leave the country. No government agency set it, and no law backed it. It didn’t matter. Fear spread anyway."
+        },
+        {
+          "type": "paragraph",
+          "text": "[AFP Fact Check](https://factcheck.afp.com/doc.afp.com.B3XN49E) traced a graphic circulating online that used South Africa’s official coat of arms to make the deadline look government-issued. It wasn’t. Officials called it fake, designed to cause panic. President Cyril Ramaphosa told anti-immigration groups directly that enforcing immigration law [is the state’s job](https://www.africanews.com/2026/06/26/south-africas-president-ramaphosa-warns-anti-immigrant-groups-over-june-30-deadline/), not theirs."
+        },
+        {
+          "type": "paragraph",
+          "text": "The fallout was real regardless. The Associated Press reported that Nigeria said two of its citizens were killed in South Africa in late June, just before the deadline. Protesters blamed foreigners for unemployment, crime, and strain on public services. Nigeria, Ghana, and Malawi all moved to bring citizens home."
+        },
+        {
+          "type": "why",
+          "text": "None of this maps directly onto Canada. But the underlying pattern travels: crossing a border doesn’t end displacement. People can be safe on paper and still not feel safe. Reaching a country isn’t the same as being welcomed by it."
+        }
+      ]
+    },
+    {
+      "heading": "A court ruling most Canadians will never hear about",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Temporary Protected Status, or TPS, is a U.S. protection Congress created in 1990 for people already in the country who can’t safely go home because of war, disaster, or similar crises. It doesn’t guarantee permanent residence. It just means you can stay and work, for now."
+        },
+        {
+          "type": "paragraph",
+          "text": "On June 25, 2026, the Supreme Court ruled in [Mullin v. Doe](https://www.supremecourt.gov/opinions/25pdf/25-1083_f204.pdf) on challenges to the termination of TPS for people from Haiti and Syria. The Court sided against the challengers on one key point: they weren’t entitled to court orders pausing the terminations while the case played out."
+        },
+        {
+          "type": "paragraph",
+          "text": "Per [The Guardian’s summary](https://www.theguardian.com/us-news/2026/jul/07/supreme-court-tps-immigration), the practical effect is that TPS decisions from the Homeland Security secretary will generally sit outside judicial review, apart from constitutional claims. That’s more than 300,000 people from Haiti and several thousand from Syria directly in the case, with ripple effects for other TPS holders."
+        },
+        {
+          "type": "paragraph",
+          "text": "Strip away the legal mechanics and there’s a plain question underneath: what happens to someone who’s spent years building a life, with a job, kids in school and a place in a community, when their legal status can shift on short notice?"
+        }
+      ]
+    },
+    {
+      "heading": "The thread",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three very different stories. One pattern: the news covers who’s allowed in and who’s allowed to stay. It rarely covers what happens after, the unglamorous, years-long work of actually settling somewhere. A language. A routine. A person who knows your name. That’s the part Haven sits in."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "IRCC: asylum claimants processed in Canada",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/statistics-open-data/immigration-stats/asylum-claims.html"
+    },
+    {
+      "label": "Al Jazeera: migrants in South Africa and the June 30 deadline",
+      "url": "https://www.aljazeera.com/news/2026/6/30/migrants-in-south-africa-fear-violence-ahead-of-june-30-deadline"
+    },
+    {
+      "label": "AFP Fact Check: the fake deportation notice",
+      "url": "https://factcheck.afp.com/doc.afp.com.B3XN49E"
+    },
+    {
+      "label": "Africanews: Ramaphosa warns anti-immigrant groups",
+      "url": "https://www.africanews.com/2026/06/26/south-africas-president-ramaphosa-warns-anti-immigrant-groups-over-june-30-deadline/"
+    },
+    {
+      "label": "Supreme Court of the United States: Mullin v. Doe",
+      "url": "https://www.supremecourt.gov/opinions/25pdf/25-1083_f204.pdf"
+    },
+    {
+      "label": "The Guardian: the Supreme Court and TPS",
+      "url": "https://www.theguardian.com/us-news/2026/jul/07/supreme-court-tps-immigration"
+    }
+  ]
+}

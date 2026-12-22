@@ -1,0 +1,19 @@
+{
+  "date": "2026-08",
+  "topic": "in-canada",
+  "readingMinutes": 4,
+  "photo": "airport-terminal.jpg",
+  "photoCredit": "Chris Leipelt on Unsplash",
+  "photoPosition": {
+    "desktop": "center center",
+    "phone": "center center",
+    "card": "center center",
+    "cardPhone": "center center"
+  },
+  "related": [
+    "canada-immigration-levels-plan-2027-2029",
+    "refugee-claims-down-63-percent",
+    "english-classes-newcomers-cut"
+  ],
+  "draft": false
+}

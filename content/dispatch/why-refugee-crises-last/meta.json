@@ -1,0 +1,19 @@
+{
+  "date": "2025-09",
+  "topic": "around-the-world",
+  "readingMinutes": 3,
+  "photo": "desert-road.jpg",
+  "photoCredit": "Roberto Shumski on Unsplash",
+  "photoPosition": {
+    "desktop": "center 55%",
+    "phone": "center center",
+    "card": "center center",
+    "cardPhone": "center center"
+  },
+  "related": [
+    "lebanon-displacement-canada-asylum-letters",
+    "iran-war-refugee-crisis",
+    "canada-immigration-levels-plan-2027-2029"
+  ],
+  "draft": false
+}

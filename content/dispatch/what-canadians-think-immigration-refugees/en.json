@@ -1,0 +1,71 @@
+{
+  "title": "What Canadians really think about immigration and refugees",
+  "summary": "56% of Canadians say there’s too much immigration. What the Environics Institute report shows about why, and the warning signs underneath.",
+  "excerpt": "56% of Canadians say there’s too much immigration. What the Environics Institute report shows about why, and the warning signs underneath.",
+  "photoAlt": "Downtown Toronto street with the CN Tower",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A new report from the Environics Institute has a headline that might make you nervous: 56% of Canadians say there’s too much immigration."
+    },
+    {
+      "type": "paragraph",
+      "text": "Don’t pack those bags. Overall, things are still looking good in Canada."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "“It’s not you, it’s Ottawa”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most Canadians recognize that this is an issue of poor government management, not opposition to newcomers themselves. Canadians are specifically frustrated about housing, the cost of living, and system capacity, not culture or security."
+        },
+        {
+          "type": "placeholder",
+          "text": "[Key stats from the Environics report go here, written out as text. In the email these were images, which search engines and screen readers can’t read.]"
+        }
+      ]
+    },
+    {
+      "heading": "But there’s still dangerous anti-immigrant sentiment brewing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The report also reveals some troubling data. History tends to repeat itself: whenever things get tough, an “us vs. them” rhetoric develops. In Canada, we can hear rumblings of that dynamic between “real Canadians” and newcomers who are seen as “fundamentally different.”"
+        },
+        {
+          "type": "placeholder",
+          "text": "[Stats from the report that point to this dynamic go here, written out as text.]"
+        },
+        {
+          "type": "why",
+          "text": "There are clearly issues in the refugee system. That means we need a serious conversation in Canada about how to make the system better for everyone, not just shut the door."
+        }
+      ]
+    },
+    {
+      "heading": "Why this data fires us up",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We wonder: of the 60% of Canadians who think newcomers aren’t sufficiently adopting Canadian values, how many are friends with a newcomer?"
+        },
+        {
+          "type": "paragraph",
+          "text": "As soon as you’re friends with a newcomer, “why don’t you just become more Canadian?” doesn’t seem so simple. Learning English or French? Classes are shutting down across the country. Spending time with Canadians? It’s pretty hard to make friends as an adult. Is there a “Canadians store” we haven’t heard of?"
+        },
+        {
+          "type": "paragraph",
+          "text": "What we’re trying to do with Haven is create a system for refugees to integrate into life in Canada. Right now, it’s hard. We can make it easier, and language is the way to do it."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Environics Institute: Canadian public opinion about immigration and refugees",
+      "url": "https://environicsinstitute.org/canadian-public-opinion-about-immigration-and-refugees-2025/"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "title": "Canada’s 2027–2029 immigration levels plan: what’s really changing",
+  "summary": "The new plan keeps last year’s targets. The bigger changes are a one-time path to permanent residence for up to 200,000 people already here, and a shift in who supports refugees when they arrive.",
+  "excerpt": "The new plan keeps last year’s targets. The bigger changes are a one-time path to permanent residence for up to 200,000 people already here, and a shift toward private refugee sponsorship.",
+  "photoAlt": "Centre Block on Parliament Hill in Ottawa",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "After years of immigration cuts, political debates, and growing frustration, you might expect some dramatic changes. Instead, Canada’s new immigration plan largely keeps the targets it set last year."
+    },
+    {
+      "type": "paragraph",
+      "text": "What has changed? Up to 200,000 people already living here could become permanent residents through a one-time measure. And the government is leaning more on private sponsors, and less on its own program, to support refugees when they arrive."
+    },
+    {
+      "type": "paragraph",
+      "text": "So is Canada building a better system, or shifting responsibility around? A bit of both."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The immigration numbers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On November 5, the government released its [2027–2029 Immigration Levels Plan](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html): 380,000 permanent residents and 370,000 new temporary residents a year. Those targets are similar to last year’s plan, and well below the 500,000 a year Canada was aiming for not long ago."
+        },
+        {
+          "type": "paragraph",
+          "text": "The reasoning hasn’t changed either. The population grew faster than housing and health care could handle, and most Canadians agree. A [new Nanos poll](https://nanos.co/stuck-in-neutral-canadian-opinion-on-immigration-steady-since-march-with-a-majority-still-wanting-fewer-arrivals-ctv-news-nanos/) found 52% want fewer immigrants and temporary residents in 2027, and 34% want about the same."
+        },
+        {
+          "type": "paragraph",
+          "text": "The real news sits outside the targets. A one-time measure will help up to 200,000 people already in Canada become permanent residents, including workers and people stuck in long humanitarian and family backlogs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pierre Poilievre [questioned how the numbers are presented](https://toronto.citynews.ca/2026/11/06/poilievre-accuses-government-of-cooking-books-on-immigration/). Mark Carney’s answer was that these people already live here. Both have a point. It’s a lot of people on top of the official target. But giving status to someone who has lived and worked here for years adds no one new to the housing market."
+        },
+        {
+          "type": "why",
+          "text": "Stability for people already contributing here is a real fix. But a target is not a plan. Lower numbers don’t build homes, and they don’t help the people who arrive succeed."
+        }
+      ]
+    },
+    {
+      "heading": "What about refugees?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Canada will resettle about 29,300 refugees from overseas next year, the same as this year. What changes is who supports them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Government-assisted refugees get their first year of support from Ottawa, while privately sponsored refugees get it from a group of Canadians who volunteer to cover their costs and help them settle. Government-assisted places now drop from 13,250 to 11,750. Privately sponsored places rise from 16,000 to 17,550."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Canadian Council for Refugees notes that government-assisted places have been cut in half since 2023, from 23,550 to 11,750. Its co-executive director, Lauren Lallemand, says the shift looks like Ottawa passing its responsibility to community groups."
+        },
+        {
+          "type": "paragraph",
+          "text": "Private sponsorship is one of the best things Canada does. But it depends on someone here being able to sponsor you. Refugees without those ties rely on the government program, and that’s the one shrinking."
+        },
+        {
+          "type": "paragraph",
+          "text": "The support refugees use to build independent lives here is shrinking too. In September, IRCC stopped funding language classes above [CLB 4](dispatch:what-is-a-clb-level), which cuts off intermediate and advanced learners. In Ontario, that’s a third of everyone in class."
+        },
+        {
+          "type": "why",
+          "text": "We argue a lot about how many refugees Canada should welcome, and very little about what happens after they land. Language is how a refugee gets a job in their field, talks to their kid’s teacher, and stops needing help at all. Cutting it saves money now and costs independence later."
+        }
+      ]
+    },
+    {
+      "heading": "Sponsoring vs. supporting a refugee",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This plan asks more of ordinary Canadians. Sponsorship is the biggest version of that: a group commits to a year of financial support, housing help, and hands-on guidance."
+        },
+        {
+          "type": "paragraph",
+          "text": "But you don’t have to sponsor a refugee to support one. Refugees already in Canada are doing the work. They’re taking classes, studying, and building careers and families in a new language. What many are missing is someone to practise with."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Government of Canada: 2027–2029 Immigration Levels Plan",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html"
+    },
+    {
+      "label": "Nanos Research: Canadian opinion on immigration levels",
+      "url": "https://nanos.co/stuck-in-neutral-canadian-opinion-on-immigration-steady-since-march-with-a-majority-still-wanting-fewer-arrivals-ctv-news-nanos/"
+    },
+    {
+      "label": "CityNews, November 6, 2026: Poilievre on how the numbers are presented",
+      "url": "https://toronto.citynews.ca/2026/11/06/poilievre-accuses-government-of-cooking-books-on-immigration/"
+    },
+    {
+      "label": "Canadian Council for Refugees: comments on government-assisted refugee places",
+      "url": "https://ccrweb.ca/en/release-2027-immigration-levels"
+    }
+  ]
+}

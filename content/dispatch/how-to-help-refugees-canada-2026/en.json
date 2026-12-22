@@ -1,0 +1,80 @@
+{
+  "title": "How to help refugees in Canada in 2026",
+  "summary": "Why helping matters more now than when Haven started, what Haven did in 2025, and the simplest ways to help a refugee this year.",
+  "excerpt": "Why helping matters more now than when Haven started, what Haven did in 2025, and the simplest ways to help a refugee this year.",
+  "photoAlt": "Two people smiling on a video call",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "We’ve started this year with news whiplash: Venezuela, Iran, Greenland. Most Canadians are pessimistic about the state of the world, and that pessimism extends to Canada."
+    },
+    {
+      "type": "paragraph",
+      "text": "When I started Haven three years ago, most Canadians around me were wonderfully optimistic. Why start Haven, when the government was already on the case? Won’t these refugees be back home soon anyway?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Three years later, our country looks very different. Government cuts to refugee services have been massive. Canada is in an objectively worse place for newcomers (and Canadians) today than it was when Haven started."
+    },
+    {
+      "type": "paragraph",
+      "text": "But I think pessimism is the wrong reaction. We need all hands on deck to make Canada better for all Canadians, and that includes new Canadians. Haven’s work matters more today than it did three years ago, precisely because things are bad."
+    },
+    {
+      "type": "why",
+      "text": "Our philosophy has always been that Canada should take as many refugees as it can without straining national infrastructure, and that Canadians should help refugees if they can, knowing that many Canadians need help themselves."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Our impact",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Haven has matched over 6,000 Canadians and refugees across the country.",
+            "Haven Language, our intensive ESL program for refugees, grew to over 950 students in 2025, making it one of the largest language programs in the country.",
+            "About 90% of matches focused mainly on conversation practice for refugees.",
+            "For 76% of Canadians, helping on Haven was their first time directly helping a refugee in Canada."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Our platform",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In 2025, our engineering team rebuilt the entire app as a modern, accessible platform. From the features you can see, like the Discover page and chat, to the ones you can’t, like the recommendation engine that suggests who to help, we’re using technology to address the refugee crisis in a new way. Haven is now on [iOS](https://apps.apple.com/ca/app/haven-refugees/id6749086200) and [Android](https://play.google.com/store/apps/details?id=org.findhaven.app.twa)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Across online channels, our goal is to create the best refugee-focused content in Canada. See what that looks like on our [Instagram](https://www.instagram.com/havenrefugees/)."
+        }
+      ]
+    },
+    {
+      "heading": "What’s next in 2026",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "With Haven Language, we’re building the best way for refugees to learn English (and soon French) in Canada: classes with teachers, practice with Canadians, and personalized individual study. With language programs closing nationally, we’re ramping up as fast as possible to make up for the gap."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2026, we plan to connect as many refugees and Canadians as we did in the last three years combined. That means another 6,000 refugees and Canadians matched."
+        }
+      ]
+    },
+    {
+      "heading": "How you can help",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Helping someone practise their English or French through a 30-minute conversation is always the easiest place to start. You can also help a refugee in your city get settled, or help someone navigate their career in Canada with advice, insight from your industry, and connections from your network."
+        }
+      ]
+    }
+  ],
+  "byline": "By Victor Lal, Founder and Executive Director"
+}
