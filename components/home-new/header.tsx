@@ -3,6 +3,8 @@
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "react"
 import { Check, ChevronDown, Globe, Menu, X } from "lucide-react"
 import { localeNames, locales, useTranslation } from "@/lib/i18n"
+import { languageButtonLabel } from "@/lib/language-label"
+import { useHeaderCollapse } from "@/lib/use-header-collapse"
 
 const SCROLL_THRESHOLD = 40
 const MOBILE_QUERY = "(max-width: 759.98px)"
@@ -26,6 +28,13 @@ export function HomeNewHeader() {
   const barRef = useRef<HTMLDivElement>(null)
   const logoRef = useRef<HTMLAnchorElement>(null)
   const mobileRef = useRef<HTMLDivElement>(null)
+  const desktopRef = useRef<HTMLDivElement>(null)
+  const collapsed = useHeaderCollapse(barRef, logoRef, desktopRef)
+
+  // The menu panel belongs to the menu-button layout; close it once the desktop links fit again.
+  useEffect(() => {
+    if (!collapsed && !window.matchMedia(MOBILE_QUERY).matches) setMenuOpen(false)
+  }, [collapsed])
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > SCROLL_THRESHOLD)
@@ -74,12 +83,12 @@ export function HomeNewHeader() {
     const inner = bar.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)
     const gap = parseFloat(style.columnGap) || 0
     if (logo.offsetWidth + gap + group.scrollWidth > inner + 0.5) setCompact((c) => c + 1)
-  }, [compact, measureKey])
+  }, [compact, measureKey, collapsed])
 
   const solid = scrolled || menuOpen
 
   return (
-    <header className="hn-header" data-solid={solid} data-compact={compact}>
+    <header className="hn-header" data-solid={solid} data-compact={compact} data-collapsed={collapsed}>
       <div ref={barRef} className="hn-container hn-header-bar">
         <a ref={logoRef} href={`/${locale}`} className="hn-logo hn-focus" aria-label={t("Haven home")}>
           <img
@@ -98,7 +107,7 @@ export function HomeNewHeader() {
           />
         </a>
 
-        <div className="hn-desktop">
+        <div ref={desktopRef} className="hn-desktop">
           <nav aria-label={t("Main navigation")}>
             <ul className="hn-nav-list">
               {NAV_LINKS.map((item) => (
@@ -200,7 +209,7 @@ function LanguageMenu() {
         ref={buttonRef}
         type="button"
         className="hn-lang hn-focus"
-        aria-label={`${t("Language")}: ${localeNames[locale]}`}
+        aria-label={languageButtonLabel({ code: locale, current: locale, pageLocale: locale, t })}
         aria-expanded={open}
         aria-controls={listId}
         onClick={() => setOpen((v) => !v)}
