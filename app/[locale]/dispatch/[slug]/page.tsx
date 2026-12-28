@@ -37,7 +37,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: content.excerpt,
       url: absoluteUrl(issuePath(locale, slug)),
       type: "article",
-      images: [{ url: shareImage, alt: meta.shareImage ? undefined : content.photoAlt }],
+      // Share images are made at 1200×630. Issue photos vary, so their size is left to the crawler.
+      images: [meta.shareImage ? { url: shareImage, width: 1200, height: 630 } : { url: shareImage, alt: content.photoAlt }],
     },
     twitter: { card: "summary_large_image", title, description: content.excerpt, images: [shareImage] },
   }

@@ -360,8 +360,17 @@
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   gap: 56px 32px;
 }
-.dp-card-extra {
-  display: none !important;
+/* Each card sits in a wrapper the controls toggle. The wrapper takes no space of its own. */
+.dp-past-item {
+  display: contents;
+}
+.dp-past-item.dp-card-extra {
+  display: none;
+}
+.dp-arrow[aria-disabled="true"] {
+  color: #8c889c;
+  border-color: #e6e3ee;
+  cursor: default;
 }
 .dp-main .dp-card {
   display: flex;
@@ -757,8 +766,11 @@
     margin: 0 -20px;
     padding: 4px 20px 12px;
   }
-  .dp-card-extra {
-    display: flex !important;
+  .dp-past-item.dp-card-extra {
+    display: contents;
+  }
+  .dp-past-item.dp-filtered-out {
+    display: none;
   }
   .dp-main .dp-card {
     flex: 0 0 78%;

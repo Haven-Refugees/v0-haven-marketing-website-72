@@ -2,7 +2,7 @@ import fs from "node:fs"
 import path from "node:path"
 import type { MetadataRoute } from "next"
 import { locales, type Locale } from "@/lib/i18n-config"
-import { absoluteUrl, issuePath, type Topic } from "./config"
+import { absoluteUrl, issuePath } from "./config"
 import { issueContentSchema, issueMetaSchema, slugPattern, type IssueContent, type IssueMeta } from "./schema"
 
 // The only module that reads Dispatch content. Pages call these functions and never touch files,
@@ -143,11 +143,6 @@ export function getIssue(slug: string, locale: Locale): LocalizedIssue | null {
 export function getHubIssues(locale: Locale): { latest: LocalizedIssue | null; past: LocalizedIssue[] } {
   const [latest = null, ...past] = getIssues(locale)
   return { latest, past }
-}
-
-export function getTopics(locale: Locale): Topic[] {
-  const used = new Set(getIssues(locale).map((i) => i.meta.topic))
-  return (["in-canada", "around-the-world", "haven-updates"] as Topic[]).filter((t) => used.has(t))
 }
 
 /**

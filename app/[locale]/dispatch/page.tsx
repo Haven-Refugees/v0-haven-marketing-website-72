@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { isValidLocale, type Locale } from "@/lib/i18n-config"
 import { HUB_SHARE_IMAGE, absoluteUrl, hubPath, imageUrl } from "@/lib/dispatch/config"
-import { getHubIssues, getTopics, validateDispatchContent } from "@/lib/dispatch/content"
+import { getHubIssues, validateDispatchContent } from "@/lib/dispatch/content"
 import { getDispatchT } from "@/lib/dispatch/i18n"
 import { DispatchShell } from "@/components/dispatch/dispatch-shell"
 import { HubHero } from "@/components/dispatch/hub/hub-hero"
@@ -57,7 +57,7 @@ export default async function DispatchHubPage({ params }: Props) {
       {englishOnly && <p className="dp-lang-note">{t("Dispatch issues are only available in English for now.")}</p>}
       <HubHero t={t} />
       {latest && <LatestIssue issue={latest} locale={locale} t={t} />}
-      <PastIssues issues={past} topics={getTopics(locale)} locale={locale} t={t} />
+      <PastIssues issues={past} locale={locale} t={t} />
       <Press locale={locale} t={t} />
       <JoinBand t={t} />
     </DispatchShell>

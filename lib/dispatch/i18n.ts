@@ -58,8 +58,3 @@ export function formatFullDate(isoDate: string, locale: Locale): string {
     timeZone: "UTC",
   }).format(new Date(Date.UTC(year, month - 1, day)))
 }
-
-export function showMoreKey(count: number, locale: Locale): string {
-  const plural = new Intl.PluralRules(intlLocale(locale)).select(count)
-  return locale === "en" && plural === "one" ? "Show {count} more issue" : "Show {count} more issues"
-}
