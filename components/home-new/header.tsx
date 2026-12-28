@@ -83,14 +83,14 @@ export function HomeNewHeader() {
       <div ref={barRef} className="hn-container hn-header-bar">
         <a ref={logoRef} href={`/${locale}`} className="hn-logo hn-focus" aria-label={t("Haven home")}>
           <img
-            src="/images/home-new/haven-logo-white.png"
+            src="/images/home-new/haven-logo-header-white.svg"
             alt=""
             width={252}
             height={52}
             className="hn-logo-white"
           />
           <img
-            src="/images/home-new/haven-logo.png"
+            src="/images/home-new/haven-logo-header.svg"
             alt=""
             width={191}
             height={42}
