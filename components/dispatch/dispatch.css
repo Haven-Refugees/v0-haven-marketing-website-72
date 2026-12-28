@@ -858,3 +858,29 @@
     margin-top: 6px;
   }
 }
+
+/* ------------------------------------------------- Shared cookie banner
+   components/cookie-consent.tsx is unchanged. While it is open it renders as a fixed div at the
+   bottom of the screen, straight after .dp. These rules only match while it is there: once it
+   closes, or if its markup ever changes, they stop applying and Dispatch works as normal.
+   The space is the banner's tallest measured size plus a margin: 318px on desktop (Manage
+   preferences open) and 391px on a 320px-wide phone in Arabic. */
+.dp:has(~ div.fixed.inset-x-0.bottom-0) {
+  padding-bottom: 340px;
+}
+html:has(.dp ~ div.fixed.inset-x-0.bottom-0) {
+  scroll-padding-bottom: 340px;
+}
+
+@media (max-width: 759.98px) {
+  .dp:has(~ div.fixed.inset-x-0.bottom-0) {
+    padding-bottom: 420px;
+  }
+  html:has(.dp ~ div.fixed.inset-x-0.bottom-0) {
+    scroll-padding-bottom: 420px;
+  }
+  /* The Join Haven bar would sit on top of the banner and fill the screen. It returns when the banner closes. */
+  .dp:has(~ div.fixed.inset-x-0.bottom-0) .dp-sticky {
+    display: none;
+  }
+}
