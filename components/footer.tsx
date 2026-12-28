@@ -83,6 +83,9 @@ export function Footer() {
               <Link href={link("/meet-the-team")} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
                 {t("Our Team")}
               </Link>
+              <Link href={link("/dispatch")} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
+                {t("Dispatch newsletter")}
+              </Link>
               <Link href={link("/user-agreement")} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
                 {t("User Agreement")}
               </Link>

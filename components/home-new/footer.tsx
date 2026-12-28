@@ -22,6 +22,7 @@ const COLUMNS = [
     links: [
       { label: "Our vision", href: "/about" },
       { label: "Our team", href: "/meet-the-team" },
+      { label: "Dispatch newsletter", href: "/dispatch" },
       { label: "Full FAQ", href: "https://findhaven.gorgias.help/en-US" },
     ],
   },
