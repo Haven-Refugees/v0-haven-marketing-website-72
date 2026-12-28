@@ -20,7 +20,7 @@ To keep an issue off the live site while you work on it, set `"draft": true`. Dr
 | `readingMinutes` | A whole number, like `4` |
 | `photo` | The photo's file name in `public/images/dispatch/` |
 | `photoCredit` | Who took it, like `"Benoit Debaix on Unsplash"`. The page adds "Photo:". |
-| `photoPosition` | Which part of the photo to keep when it's cropped. `desktop` and `phone` are the issue page; `card` and `cardPhone` are the hub card. Use CSS positions like `"center 30%"`. |
+| `photoPosition` | Which part of the photo to keep when it's cropped. `desktop` and `phone` are the issue page; `card` and `cardPhone` are the hub card. Optional `related` is the small card at the end of other issues (uses `card` if left out). Use CSS positions like `"center 30%"`. |
 | `shareImage` | Optional. A 1200×630 image for social sharing. Uses the photo if left out. |
 | `related` | Exactly three other issue folder names, in order |
 | `draft` | `true` or `false` |

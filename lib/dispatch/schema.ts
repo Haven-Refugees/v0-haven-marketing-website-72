@@ -27,6 +27,7 @@ export const issueMetaSchema = z
         phone: objectPosition,
         card: objectPosition,
         cardPhone: objectPosition,
+        related: objectPosition.optional(),
       })
       .strict(),
     shareImage: imageFile.optional(),
