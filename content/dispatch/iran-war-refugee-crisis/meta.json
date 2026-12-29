@@ -1,0 +1,20 @@
+{
+  "date": "2026-03",
+  "topic": "around-the-world",
+  "readingMinutes": 3,
+  "photo": "tehran-skyline.jpg",
+  "photoCredit": "Mohammad Amirahmadi on Unsplash",
+  "photoPosition": {
+    "desktop": "center 45%",
+    "phone": "70% center",
+    "card": "center center",
+    "cardPhone": "65% center",
+    "related": "65% center"
+  },
+  "related": [
+    "lebanon-displacement-canada-asylum-letters",
+    "why-refugee-crises-last",
+    "canada-immigration-levels-plan-2027-2029"
+  ],
+  "draft": false
+}

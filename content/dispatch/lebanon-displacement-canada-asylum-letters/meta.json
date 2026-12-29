@@ -1,0 +1,19 @@
+{
+  "date": "2026-04",
+  "topic": "around-the-world",
+  "readingMinutes": 4,
+  "photo": "beirut-coastline.jpg",
+  "photoCredit": "Piotr Chrobot on Unsplash",
+  "photoPosition": {
+    "desktop": "center 55%",
+    "phone": "center center",
+    "card": "center center",
+    "cardPhone": "center center"
+  },
+  "related": [
+    "iran-war-refugee-crisis",
+    "why-refugee-crises-last",
+    "canada-immigration-levels-plan-2027-2029"
+  ],
+  "draft": false
+}

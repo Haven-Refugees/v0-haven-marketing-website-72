@@ -6,6 +6,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  outputFileTracingIncludes: { '/*/dispatch{,/*}': ['./content/dispatch/**/*'] },
   // Reverse-proxy PostHog through /ingest to reduce ad-blocker loss
   // (mirrors the app at app.findhaven.org).
   async rewrites() {

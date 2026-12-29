@@ -1,0 +1,19 @@
+{
+  "date": "2026-10",
+  "topic": "haven-updates",
+  "readingMinutes": 2,
+  "photo": "cafe-conversation.jpg",
+  "photoCredit": "Vitaly Gariev on Unsplash",
+  "photoPosition": {
+    "desktop": "center 35%",
+    "phone": "center center",
+    "card": "center 40%",
+    "cardPhone": "center center"
+  },
+  "related": [
+    "how-to-help-refugees-canada-2026",
+    "canada-immigration-levels-plan-2027-2029",
+    "canada-more-immigrants-to-fewer"
+  ],
+  "draft": false
+}

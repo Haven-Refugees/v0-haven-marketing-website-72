@@ -1,0 +1,19 @@
+{
+  "date": "2026-05",
+  "topic": "in-canada",
+  "readingMinutes": 3,
+  "photo": "empty-classroom.jpg",
+  "photoCredit": "Mche Lee on Unsplash",
+  "photoPosition": {
+    "desktop": "center center",
+    "phone": "center center",
+    "card": "center center",
+    "cardPhone": "center center"
+  },
+  "related": [
+    "canada-immigration-levels-plan-2027-2029",
+    "canada-more-immigrants-to-fewer",
+    "refugee-claims-down-63-percent"
+  ],
+  "draft": false
+}

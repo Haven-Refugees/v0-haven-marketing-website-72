@@ -1,0 +1,91 @@
+{
+  "title": "How Canada went from welcoming more immigrants to wanting fewer",
+  "summary": "A decade ago, Canada was asking for more newcomers. Here’s how the conversation changed, and who’s living through it now.",
+  "excerpt": "From resettling 25,000 Syrian refugees in 2015 to today’s cuts: how opinion flipped in ten years, and who is living through it now.",
+  "photoAlt": "Aerial view of planes parked at an airport terminal",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "If you only looked at Canada’s immigration debate today, you’d assume we’ve been arguing about this forever."
+    },
+    {
+      "type": "paragraph",
+      "text": "We haven’t. Just over a decade ago, welcoming more refugees helped decide a federal election, and Canada’s most influential economists and politicians across party lines were saying the country desperately needed more newcomers. CBC’s Front Burner went back through that history. Here’s the short version."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The refugee crisis that helped change a Canadian election",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In September 2015, Canada was in the middle of a federal election when a photograph appeared on front pages around the world."
+        },
+        {
+          "type": "paragraph",
+          "text": "Three-year-old Alan Kurdi had drowned alongside his mother and brother while his family tried to escape the war in Syria. Alan also had a connection to Canada: his aunt lived in British Columbia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Suddenly, Canada’s response to the Syrian refugee crisis became an election issue. Justin Trudeau criticized Stephen Harper’s government for not doing enough and promised that a Liberal government would bring 25,000 Syrian refugees to Canada."
+        },
+        {
+          "type": "paragraph",
+          "text": "The humanitarian push helped, and the Liberals won. By February 2016, Canada had welcomed 25,000 Syrian refugees. For comparison, the Obama administration was pledging to accept 10,000 around the same time."
+        },
+        {
+          "type": "paragraph",
+          "text": "Images of Trudeau greeting newly arrived families at Pearson Airport, handing out winter coats and saying “Welcome to your new home” became part of Canada’s political identity. And Canadians largely agreed: researchers at the Environics Institute found attitudes toward immigrants and refugees were becoming more positive."
+        }
+      ]
+    },
+    {
+      "heading": "The argument to grow the population",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The humanitarian case was only half of it. The other half was demographic. Canadians were getting older. Labour-force participation was expected to fall. More retirees meant fewer workers supporting the economy."
+        },
+        {
+          "type": "paragraph",
+          "text": "By 2022, that thinking had spread across party lines. Doug Ford was talking about a historic labour shortage. Jason Kenney said Alberta employers couldn’t find enough workers. Pierre Poilievre said there was “just no way around” immigration when Canada had hundreds of thousands of vacant jobs."
+        },
+        {
+          "type": "paragraph",
+          "text": "For a while, the debate wasn’t really about whether Canada needed more people. It was about how quickly we could get them here."
+        }
+      ]
+    },
+    {
+      "heading": "What happens when a country changes its mind?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Employers said they couldn’t find people, so Ottawa opened the taps. The Temporary Foreign Worker Program was loosened, letting some sectors fill up to 30% of low-wage positions with temporary foreign workers. International students were allowed to work unlimited hours, becoming what labour economist Christopher Worswick called a “de facto Temporary Foreign Worker Program.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Then the mood changed. The surge collided with a housing crisis, inflation, and growing concern about jobs and public services. In 2022, 27% of Canadians told Environics immigration levels were too high. By 2024, that was 58%, the fastest two-year shift since Environics began asking the question in 1977."
+        },
+        {
+          "type": "paragraph",
+          "text": "Politicians moved with it. Trudeau went from expanding immigration to saying temporary immigration had outgrown what Canada could absorb. Poilievre went from saying Canada was “not running out of space” in 2022 to saying “there’s no room” two years later."
+        },
+        {
+          "type": "paragraph",
+          "text": "The one piece of good news: the number has stopped climbing. A majority (56%) still says levels are too high, but the sentiment levelled off in 2025."
+        },
+        {
+          "type": "why",
+          "text": "Ten years, and the country’s position has flipped. But almost all of the argument has been about how many people come in, and almost none of it about the people already here. They need English or French to work, to see a doctor, to talk to their kid’s teacher. Whatever you make of the levels debate, that part isn’t controversial."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "CBC Front Burner: Canada’s immigration 180",
+      "url": "https://www.cbc.ca/radio/frontburner/canada-s-immigration-180-part-2-transcript-9.7308851"
+    }
+  ]
+}

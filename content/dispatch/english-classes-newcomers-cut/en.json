@@ -1,0 +1,79 @@
+{
+  "title": "English classes for newcomers are being cut across Canada",
+  "summary": "Some of Canada’s biggest English programs are getting cut. The people they serve aren’t going anywhere. Plus what Bill C-12 could mean for LGBTQ+ refugee claimants.",
+  "excerpt": "What losing classes above a basic level means for people already here, and why Bill C-12 worries advocates for LGBTQ+ refugee claimants.",
+  "photoAlt": "Rows of empty desks in a classroom",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "This issue doesn’t have a conflict escalating or a Trump headline to lead with. What it has is quieter and, honestly, more frustrating: a funding cut that most Canadians won’t hear about, and hundreds of people who will feel it by September."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The funding left. The people didn’t.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Across Canada, government-funded English programs are being cut. In Calgary, [the city’s largest program is eliminating every class above a basic conversational level this September](https://calgaryherald.com/news/layoffs-calgary-newcomer-agency-ties-federal-cuts-shrink-english-language-programs)."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Haven version is simpler: hundreds of people who are already here, already learning, already trying to work and build lives in Canada are about to lose one of the few supports helping them do that."
+        },
+        {
+          "type": "paragraph",
+          "text": "A basic conversational level is enough to get through a simple exchange. It is not enough for a strong cover letter, a confident job interview, or a return to the career someone had before they had to leave home."
+        },
+        {
+          "type": "paragraph",
+          "text": "And when formal language programs disappear, people don’t suddenly stop needing English. They still need to talk to landlords, teachers, doctors, coworkers, and employers. They still need practice. They still need people willing to be patient while they find the words."
+        },
+        {
+          "type": "why",
+          "text": "A 30-minute conversation with a Canadian volunteer does not replace a full English class. But it can help someone keep practising when they’re on a waitlist, build confidence between classes, and make English feel less like a test and more like something they can use in real life."
+        }
+      ]
+    },
+    {
+      "heading": "How Haven is responding",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Haven combines structured online language classes with real conversation practice with Canadian volunteers. As formal programs shrink across the country, we believe this model, accessible learning paired with real human connection, is what a modern English program actually needs to look like."
+        },
+        {
+          "type": "paragraph",
+          "text": "The people affected by these cuts are not statistics in a funding story. They’re future coworkers, neighbours, classmates and friends."
+        }
+      ]
+    },
+    {
+      "heading": "A new asylum law and LGBTQ+ refugee claimants",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "[CBC recently covered](https://www.cbc.ca/news/canada/asylum-law-lgbtq-claimants-9.7196381) Canada’s new asylum law, Bill C-12, and why some advocates are worried about what it could mean for LGBTQ+ refugees and claimants."
+        },
+        {
+          "type": "paragraph",
+          "text": "The concern is straightforward: some people may now be blocked from making a refugee claim if more than a year has passed since they first entered Canada."
+        },
+        {
+          "type": "paragraph",
+          "text": "For LGBTQ+ claimants, that timeline can be complicated. Not everyone is ready to share their story right away. Some people need time to understand their options, feel safe enough to talk about what they’ve experienced, or realize that going back home may not be safe."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Calgary Herald: federal cuts shrink English language programs",
+      "url": "https://calgaryherald.com/news/layoffs-calgary-newcomer-agency-ties-federal-cuts-shrink-english-language-programs"
+    },
+    {
+      "label": "CBC News: Bill C-12 and LGBTQ+ refugee claimants",
+      "url": "https://www.cbc.ca/news/canada/asylum-law-lgbtq-claimants-9.7196381"
+    }
+  ]
+}

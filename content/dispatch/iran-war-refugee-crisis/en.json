@@ -1,0 +1,87 @@
+{
+  "title": "Could the war in Iran become the next big refugee crisis?",
+  "summary": "Iran has over 90 million people. What four years of war in Ukraine can tell us about how long wars, and displacement, really last.",
+  "excerpt": "Iran has over 90 million people. What four years of war in Ukraine can tell us about how long wars, and displacement, really last.",
+  "photoAlt": "Tehran skyline at dusk with the Milad Tower",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Iran is in the news everywhere. Here’s another perspective on what could come next, because, in case you’ve noticed, absolutely no one knows."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Could Iran turn into a refugee crisis?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The European Union has already warned that the war in Iran could result in [“the largest refugee crisis in decades.”](https://www.independent.co.uk/news/world/middle-east/iran-war-us-refugee-crisis-eu-b2931172.html)"
+        },
+        {
+          "type": "paragraph",
+          "text": "That’s primarily because of Iran’s massive population. At over 90 million, the risk of large-scale displacement is much higher than in Ukraine, Syria, or elsewhere."
+        },
+        {
+          "type": "paragraph",
+          "text": "When this issue went out, a few days into the war, things were impossible to predict. The U.S. could back out claiming victory, or double down. Iran’s regime could fall, or the existing leadership could turn this into a long, grinding war [to try to outlast the U.S. and Israel](https://www.nytimes.com/2026/03/03/world/europe/iran-war-strategy-trump-israel.html)."
+        },
+        {
+          "type": "why",
+          "text": "Time is the thing to watch. Long wars lead to displacement; short wars usually don’t. Unfortunately, we’re collectively not very good at predicting how long wars will last."
+        }
+      ]
+    },
+    {
+      "heading": "What Ukraine can tell us about Iran",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The war in Ukraine was supposed to last [three to four days](https://www.kyivpost.com/analysis/70466). It’s now in its fifth year."
+        },
+        {
+          "type": "paragraph",
+          "text": "The popular wisdom at the start was that widespread migration wasn’t likely. A short war meant some Ukrainians would be displaced internally, but there wouldn’t be a refugee crisis. Instead, over six million have now left Ukraine, with many more displaced within the country."
+        },
+        {
+          "type": "paragraph",
+          "text": "Refugee crises are incredibly difficult to predict. Mass migration from Iran may not seem likely, and yet it could very well happen. The Iranian regime has already shown it is capable of [killing thousands](https://www.bbc.com/news/articles/c62v248xkl5o) to stamp out dissent. What happens when that same regime is cornered, loses its leader, and does everything in its power to survive?"
+        }
+      ]
+    },
+    {
+      "heading": "Iranians and Ukrainians are already coming to Canada",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A large number of Iranians have landed in Canada over the past few years and joined Haven. They point to what many Canadians are now reading about in the news: a repressive, authoritarian regime that refused to loosen its control over people’s lives, forcing them to leave."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ukrainians continue to form the largest refugee group on Haven, since they also make up the largest population of refugee arrivals in Canada in the past few years."
+        },
+        {
+          "type": "paragraph",
+          "text": "The easiest way for any Canadian to help is a 30-minute conversation that helps someone practise their English or French, starting with [this intro chat guide](https://findhaven.notion.site/Your-First-Chat-Introductions-and-Learning-Goals-1e6d71ffaf6e81278916f8440457d262)."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Independent: EU warns of refugee crisis",
+      "url": "https://www.independent.co.uk/news/world/middle-east/iran-war-us-refugee-crisis-eu-b2931172.html"
+    },
+    {
+      "label": "The New York Times: Iran’s war strategy",
+      "url": "https://www.nytimes.com/2026/03/03/world/europe/iran-war-strategy-trump-israel.html"
+    },
+    {
+      "label": "Kyiv Post: early predictions for the war in Ukraine",
+      "url": "https://www.kyivpost.com/analysis/70466"
+    },
+    {
+      "label": "BBC News: Iran’s crackdown on dissent",
+      "url": "https://www.bbc.com/news/articles/c62v248xkl5o"
+    }
+  ]
+}

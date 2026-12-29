@@ -1,0 +1,19 @@
+{
+  "date": "2026-07",
+  "topic": "in-canada",
+  "readingMinutes": 4,
+  "photo": "signing-paperwork.jpg",
+  "photoCredit": "Romain Dancre on Unsplash",
+  "photoPosition": {
+    "desktop": "center 40%",
+    "phone": "center center",
+    "card": "center center",
+    "cardPhone": "center center"
+  },
+  "related": [
+    "canada-immigration-levels-plan-2027-2029",
+    "canada-more-immigrants-to-fewer",
+    "english-classes-newcomers-cut"
+  ],
+  "draft": false
+}
