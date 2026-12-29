@@ -1,6 +1,7 @@
 "use client"
 
 import { useTranslation } from "@/lib/i18n"
+import { DISPATCH_PATH, isDispatchListed } from "@/lib/dispatch/config"
 
 const COLUMNS = [
   {
@@ -23,7 +24,7 @@ const COLUMNS = [
     links: [
       { label: "Our vision", href: "/about" },
       { label: "Our team", href: "/meet-the-team" },
-      { label: "Dispatch newsletter", href: "/dispatch" },
+      { label: "Dispatch newsletter", href: DISPATCH_PATH },
       { label: "Full FAQ", href: "https://findhaven.gorgias.help/en-US" },
     ],
   },
@@ -66,7 +67,7 @@ export function HomeNewFooter() {
             <div key={column.title} className="hn-foot-col">
               <h2 className="hn-foot-heading">{t(column.title)}</h2>
               <ul className="hn-foot-links">
-                {column.links.map((item) => (
+                {column.links.filter((item) => item.href !== DISPATCH_PATH || isDispatchListed(locale)).map((item) => (
                   <li key={item.label}>
                     <a href={footerHref(item.href, locale, link)} className="hn-foot-link">
                       {t(item.label)}

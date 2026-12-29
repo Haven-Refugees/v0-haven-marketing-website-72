@@ -4,6 +4,14 @@ import type { Locale } from "@/lib/i18n-config"
 export const SITE_URL = "https://www.findhaven.org"
 export const DISPATCH_PATH = "/dispatch"
 
+// Languages whose Dispatch translations have been reviewed. Only these show the footer link to
+// Dispatch and let search engines index Dispatch pages. Add a language here to turn both on.
+export const REVIEWED_LOCALES: readonly Locale[] = ["en"]
+
+export function isDispatchListed(locale: Locale): boolean {
+  return REVIEWED_LOCALES.includes(locale)
+}
+
 export const SIGNUP_URL = "https://app.findhaven.org/signup"
 export const DISCOVER_URL = "https://app.findhaven.org/discover"
 
