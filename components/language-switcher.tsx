@@ -1,15 +1,17 @@
 "use client"
 
 import { useTranslation, locales, localeNames, type Locale } from "@/lib/i18n"
+import { languageButtonLabel } from "@/lib/language-label"
 import { Globe } from "lucide-react"
 import { useState, useRef, useEffect } from "react"
 import { usePathname } from "next/navigation"
 
 export function LanguageSwitcher({ campaignLanguage, onCampaignLanguageChange }: { campaignLanguage?: Locale; onCampaignLanguageChange?: (locale: Locale) => void } = {}) {
-  const { locale } = useTranslation()
+  const { locale, t } = useTranslation()
   const pathname = usePathname()
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
+  const shownLocale = campaignLanguage ?? locale
 
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
@@ -35,10 +37,10 @@ export function LanguageSwitcher({ campaignLanguage, onCampaignLanguageChange }:
       <button
         className="flex items-center gap-1.5 text-muted-foreground hover:text-foreground transition-colors"
         onClick={() => setOpen(!open)}
-        aria-label="Language"
+        aria-label={languageButtonLabel({ code: shownLocale, current: shownLocale, pageLocale: locale, t })}
       >
         <Globe className="w-5 h-5" />
-        <span className="text-sm uppercase">{campaignLanguage === "uk" ? "UK" : campaignLanguage ?? locale}</span>
+        <span className="text-sm uppercase">{shownLocale}</span>
       </button>
 
       {open && (

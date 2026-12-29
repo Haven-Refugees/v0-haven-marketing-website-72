@@ -417,6 +417,16 @@
   }
 }
 
+/* Wider screens where the desktop links don't fit, such as 200% zoom or a longer translation:
+   the header measures itself and uses the menu-button layout instead. */
+.hn-header[data-collapsed="true"] .hn-desktop {
+  display: none;
+}
+
+.hn-header[data-collapsed="true"] .hn-mobile {
+  display: flex;
+}
+
 /* Hero */
 .hn-hero {
   position: relative;
