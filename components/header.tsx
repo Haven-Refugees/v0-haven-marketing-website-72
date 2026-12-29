@@ -3,8 +3,9 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Menu, X, ChevronDown } from "lucide-react"
-import { useState } from "react"
+import { useRef, useState } from "react"
 import { useTranslation } from "@/lib/i18n"
+import { useHeaderCollapse } from "@/lib/use-header-collapse"
 import { useTrackingLink } from "@/components/tracking-provider"
 import { LanguageSwitcher } from "@/components/language-switcher"
 import {
@@ -21,11 +22,19 @@ export function Header({ campaignLanguage, onCampaignLanguageChange, uccMobileHe
   const [aboutOpen, setAboutOpen] = useState(false)
   const { t, link } = useTranslation()
   const withTracking = useTrackingLink()
+  const barRef = useRef<HTMLDivElement>(null)
+  const logoRef = useRef<HTMLAnchorElement>(null)
+  const desktopRef = useRef<HTMLDivElement>(null)
+  // At 200% zoom or with a longer translation the desktop links can run off the screen;
+  // the menu-button layout takes over only then.
+  const collapsed = useHeaderCollapse(barRef, logoRef, desktopRef)
+  const desktopClass = collapsed ? "hidden" : uccMobileHeader ? "hidden lg:flex" : "hidden md:flex"
+  const mobileOnlyClass = collapsed ? "" : uccMobileHeader ? "lg:hidden" : "md:hidden"
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 h-[var(--header-h)] bg-white backdrop-blur-md border-b border-border">
-      <div className="max-w-7xl mx-auto h-full px-6 flex items-center justify-between">
-        <Link href={link("/")} className="flex items-center">
+      <div ref={barRef} className="max-w-7xl mx-auto h-full px-6 flex items-center justify-between">
+        <Link ref={logoRef} href={link("/")} className="flex items-center">
           <img 
             src="/images/haven-logo.png" 
             alt="Haven" 
@@ -34,7 +43,7 @@ export function Header({ campaignLanguage, onCampaignLanguageChange, uccMobileHe
           />
         </Link>
 
-        <div className={`${uccMobileHeader ? "hidden lg:flex" : "hidden md:flex"} items-center gap-4 lg:gap-6`}>
+        <div ref={desktopRef} className={`${desktopClass} items-center gap-4 lg:gap-6`}>
           <Link href={link("/for-newcomers")} className="font-body text-muted-foreground hover:text-foreground transition-colors text-sm lg:text-base whitespace-nowrap">
             {t("For Newcomers")}
           </Link>
@@ -84,7 +93,7 @@ export function Header({ campaignLanguage, onCampaignLanguageChange, uccMobileHe
         </div>
 
         <button
-          className={`${uccMobileHeader ? "lg:hidden" : "md:hidden"} p-2`}
+          className={`${mobileOnlyClass} p-2`}
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-label="Toggle menu"
         >
@@ -93,7 +102,7 @@ export function Header({ campaignLanguage, onCampaignLanguageChange, uccMobileHe
       </div>
 
       {mobileMenuOpen && (
-        <div className={`${uccMobileHeader ? "lg:hidden" : "md:hidden"} bg-background border-t border-border`}>
+        <div className={`${mobileOnlyClass} bg-background border-t border-border`}>
           <nav className="flex flex-col p-6 gap-4">
             <Link 
               href={link("/for-newcomers")} 

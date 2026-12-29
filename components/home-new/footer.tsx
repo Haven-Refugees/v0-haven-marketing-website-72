@@ -7,7 +7,8 @@ const COLUMNS = [
     title: "Volunteers",
     links: [
       { label: "How you can help", href: "/for-canadians" },
-      { label: "Volunteer questions", href: "#faq" },
+      // The FAQ is on the homepage; this works from every page, in the visitor's language.
+      { label: "Volunteer questions", href: "/#faq" },
     ],
   },
   {
@@ -34,8 +35,13 @@ const SOCIALS = [
   { label: "Facebook", href: "https://www.facebook.com/people/Haven-Refugees/100091991002682/" },
 ]
 
+function footerHref(href: string, locale: string, link: (path: string) => string): string {
+  if (href.startsWith("/#")) return `/${locale}${href.slice(1)}`
+  return href.startsWith("/") ? link(href) : href
+}
+
 export function HomeNewFooter() {
-  const { t, link } = useTranslation()
+  const { t, link, locale } = useTranslation()
 
   return (
     <footer id="about" className="hn-foot">
@@ -62,7 +68,7 @@ export function HomeNewFooter() {
               <ul className="hn-foot-links">
                 {column.links.map((item) => (
                   <li key={item.label}>
-                    <a href={item.href.startsWith("/") ? link(item.href) : item.href} className="hn-foot-link">
+                    <a href={footerHref(item.href, locale, link)} className="hn-foot-link">
                       {t(item.label)}
                     </a>
                   </li>
