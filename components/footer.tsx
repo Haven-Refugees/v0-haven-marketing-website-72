@@ -3,9 +3,10 @@
 import Link from "next/link"
 import { Instagram, Linkedin, Facebook } from "lucide-react"
 import { useTranslation } from "@/lib/i18n"
+import { DISPATCH_PATH, isDispatchListed } from "@/lib/dispatch/config"
 
 export function Footer() {
-  const { t, link } = useTranslation()
+  const { t, link, locale } = useTranslation()
 
   return (
     <footer className="bg-ink text-white py-12 md:py-16">
@@ -83,6 +84,11 @@ export function Footer() {
               <Link href={link("/meet-the-team")} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
                 {t("Our Team")}
               </Link>
+              {isDispatchListed(locale) && (
+                <Link href={link(DISPATCH_PATH)} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
+                  {t("Dispatch newsletter")}
+                </Link>
+              )}
               <Link href={link("/user-agreement")} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
                 {t("User Agreement")}
               </Link>

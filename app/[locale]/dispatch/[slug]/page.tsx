@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { isValidLocale, type Locale } from "@/lib/i18n-config"
-import { absoluteUrl, imageUrl, issuePath } from "@/lib/dispatch/config"
+import { absoluteUrl, imageUrl, isDispatchListed, issuePath } from "@/lib/dispatch/config"
 import { getIssue, getRelatedIssues, validateDispatchContent } from "@/lib/dispatch/content"
 import { getDispatchT } from "@/lib/dispatch/i18n"
 import { DispatchShell } from "@/components/dispatch/dispatch-shell"
@@ -28,8 +28,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title,
     description: content.excerpt,
-    // Unlisted until launch stage 2.
-    robots: { index: false, follow: true },
+    // Languages not yet reviewed stay out of search results.
+    ...(isDispatchListed(locale) ? {} : { robots: { index: false, follow: true } }),
     // Issues are English only for now, so every language points to the English page.
     alternates: { canonical: absoluteUrl(issuePath("en", slug)) },
     openGraph: {

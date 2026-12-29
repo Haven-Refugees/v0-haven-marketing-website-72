@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { isValidLocale, type Locale } from "@/lib/i18n-config"
-import { HUB_SHARE_IMAGE, absoluteUrl, hubPath, imageUrl } from "@/lib/dispatch/config"
+import { HUB_SHARE_IMAGE, absoluteUrl, hubPath, imageUrl, isDispatchListed } from "@/lib/dispatch/config"
 import { getHubIssues, validateDispatchContent } from "@/lib/dispatch/content"
 import { getDispatchT } from "@/lib/dispatch/i18n"
 import { DispatchShell } from "@/components/dispatch/dispatch-shell"
@@ -33,8 +33,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title,
     description,
-    // Unlisted until launch stage 2.
-    robots: { index: false, follow: true },
+    // Languages not yet reviewed stay out of search results.
+    ...(isDispatchListed(locale) ? {} : { robots: { index: false, follow: true } }),
     // Issues are English only for now, so every language points to the English hub.
     alternates: { canonical: absoluteUrl(hubPath("en")) },
     openGraph: { title, description, url: absoluteUrl(hubPath(locale)), type: "website", images: [shareImage] },

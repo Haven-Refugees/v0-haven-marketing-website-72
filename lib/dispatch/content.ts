@@ -2,7 +2,7 @@ import fs from "node:fs"
 import path from "node:path"
 import type { MetadataRoute } from "next"
 import { locales, type Locale } from "@/lib/i18n-config"
-import { absoluteUrl, issuePath } from "./config"
+import { absoluteUrl, hubPath, issuePath } from "./config"
 import { issueContentSchema, issueMetaSchema, slugPattern, type IssueContent, type IssueMeta } from "./schema"
 
 // The only module that reads Dispatch content. Pages call these functions and never touch files,
@@ -166,13 +166,19 @@ export function getRelatedIssues(slug: string, locale: Locale): LocalizedIssue[]
   return chosen.map((issue) => localize(issue, locale))
 }
 
-/** Ready for launch stage 2. Not connected to a sitemap yet, so Dispatch stays unlisted. */
+/**
+ * The English hub and every published English issue, for app/sitemap.ts. Drafts are always left
+ * out, even on previews where they can be viewed. Other languages show the English article with
+ * a canonical link to the English page, so they're added once issues are translated.
+ */
 export function getDispatchSitemapEntries(): MetadataRoute.Sitemap {
-  const issues = visibleIssues()
-  return issues.map((issue) => ({
-    url: absoluteUrl(issuePath("en", issue.slug)),
-    lastModified: `${issue.meta.date}-01`,
-  }))
+  const published = allIssues().filter((issue) => !issue.meta.draft)
+  if (published.length === 0) return []
+  const lastModified = (issue: Issue) => `${issue.meta.date}-01`
+  return [
+    { url: absoluteUrl(hubPath("en")), lastModified: lastModified(published[0]) },
+    ...published.map((issue) => ({ url: absoluteUrl(issuePath("en", issue.slug)), lastModified: lastModified(issue) })),
+  ]
 }
 
 // ---------------------------------------------------------------------------------------------
