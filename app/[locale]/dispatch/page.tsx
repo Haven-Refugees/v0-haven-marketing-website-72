@@ -33,8 +33,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title,
     description,
-    // Unlisted until launch stage 2.
-    robots: { index: false, follow: true },
     // Issues are English only for now, so every language points to the English hub.
     alternates: { canonical: absoluteUrl(hubPath("en")) },
     openGraph: { title, description, url: absoluteUrl(hubPath(locale)), type: "website", images: [shareImage] },
