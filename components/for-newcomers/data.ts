@@ -134,7 +134,6 @@ export const VOLUNTEERS = [
   { photo: "volunteer-reshmi.jpg", name: msg("Reshmi"), city: msg("Lives in Toronto"), alt: msg("Reshmi smiling") },
   { photo: "volunteer-skylar.jpg", name: msg("Skylar G."), city: msg("Lives in Edmonton"), alt: msg("Skylar in a light grey suit outdoors") },
   { photo: "volunteer-ina.jpg", name: msg("Ina"), city: msg("Lives in Halifax"), alt: msg("Ina smiling, resting her chin on her hand by a harbour") },
-  { photo: "volunteer-ryan.jpg", name: msg("Ryan B."), city: msg("Haven volunteer"), alt: msg("Ryan smiling, resting his chin on his hands") },
   { photo: "volunteer-jessica.jpg", name: msg("Jessica"), city: msg("Lives in Montreal"), alt: msg("Jessica smiling in front of autumn trees") },
   { photo: "volunteer-donna.jpg", name: msg("Donna P."), city: msg("Lives in Cambridge"), alt: msg("Donna standing in a field in a denim jacket") },
 ]
