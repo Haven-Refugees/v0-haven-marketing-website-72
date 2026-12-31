@@ -4,6 +4,7 @@ import Link from "next/link"
 import { Instagram, Linkedin, Facebook } from "lucide-react"
 import { useTranslation } from "@/lib/i18n"
 import { DISPATCH_PATH, isDispatchListed } from "@/lib/dispatch/config"
+import { currentYear } from "@/lib/current-year"
 
 export function Footer() {
   const { t, link, locale } = useTranslation()
@@ -104,8 +105,8 @@ export function Footer() {
 
         <div className="border-t border-white/10 pt-6 md:pt-8 flex flex-col md:flex-row justify-between items-center md:items-center gap-4 text-center md:text-left">
           <div>
-            <p className="font-body text-white/50 text-xs md:text-sm">
-              © {new Date().getFullYear()} Haven Refugees. {t("All rights reserved.")}
+            <p suppressHydrationWarning className="font-body text-white/50 text-xs md:text-sm">
+              © {currentYear()} Haven Refugees. {t("All rights reserved.")}
             </p>
             <p className="font-body text-white/50 text-xs md:text-sm">
               {t("Registered Canadian charity")} · CRA #758177547 RR 0001

@@ -2,6 +2,7 @@
 
 import { useTranslation } from "@/lib/i18n"
 import { DISPATCH_PATH, isDispatchListed } from "@/lib/dispatch/config"
+import { currentYear } from "@/lib/current-year"
 
 const COLUMNS = [
   {
@@ -81,7 +82,9 @@ export function HomeNewFooter() {
       </div>
 
       <div className="hn-foot-bottom">
-        <p>{t("© 2026 Haven Refugees. Registered Canadian charity, CRA #758177547 RR 0001")}</p>
+        <p suppressHydrationWarning>
+          {t("© {year} Haven Refugees. Registered Canadian charity, CRA #758177547 RR 0001").replace("{year}", currentYear())}
+        </p>
         <p>
           {t("Questions? ")}
           <a href="mailto:info@findhaven.org" className="hn-foot-inline-link">
