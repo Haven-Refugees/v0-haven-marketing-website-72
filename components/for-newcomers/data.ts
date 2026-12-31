@@ -258,7 +258,7 @@ export const FAQS = [
   {
     q: msg("Who will I talk to?"),
     a: msg(
-      "You choose. You can look at profiles of Canadian volunteers by city, language or country of origin, and say hello to anyone you like. Every member verifies their ID before joining.",
+      "You choose. You can look at profiles of Canadian volunteers by city, language or country of origin, and say hello to anyone you like.",
     ),
   },
   {

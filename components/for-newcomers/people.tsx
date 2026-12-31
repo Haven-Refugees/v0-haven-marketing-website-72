@@ -155,7 +155,7 @@ function VolunteersCard() {
           {fill(
             t("{supporters} are available to help you practise English and French."),
             "{supporters}",
-            <strong className="font-bold text-nc-blue">{t("[X] supporters")}</strong>,
+            <strong className="font-bold text-nc-blue">{t("1,200+ supporters")}</strong>,
           )}
         </p>
       </div>
