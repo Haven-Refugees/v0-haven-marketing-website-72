@@ -1,13 +1,13 @@
 import type { Metadata } from "next"
 import { getDictionary } from "@/lib/get-dictionary"
 import { HomeNewFooter } from "@/components/home-new/footer"
-import { NewcomersHeader } from "@/components/for-newcomers/header"
+import { Header } from "@/components/header"
 import { Hero, TrustBanner } from "@/components/for-newcomers/hero"
 import { BestWay, ChooseHowToLearn } from "@/components/for-newcomers/ways-to-learn"
 import { LanguageProgram } from "@/components/for-newcomers/program"
 import { Conversations, Teachers } from "@/components/for-newcomers/people"
 import { ClosingBanner, Eligibility, Faq, Topics } from "@/components/for-newcomers/closing-sections"
-import { PAGE_LOCALES, type PageLocale } from "@/components/for-newcomers/data"
+import { PAGE_LOCALES, SIGNUP_URL, type PageLocale } from "@/components/for-newcomers/data"
 import { LegacyNewcomersPage } from "@/components/for-newcomers/legacy-page"
 import "@/components/home-new/home-new.css"
 import "@/components/for-newcomers/for-newcomers.css"
@@ -61,12 +61,12 @@ export default async function ForNewcomersPage({ params }: Props) {
     <div className="nc bg-white font-body text-nc-ink">
       <a
         href="#main"
-        className="absolute left-4 top-[-80px] z-50 rounded-full bg-nc-ink px-5 py-3 font-body text-[15px] font-bold text-white no-underline focus:top-3 focus:text-white"
+        className="absolute left-4 top-[-80px] z-[60] rounded-full bg-nc-ink px-5 py-3 font-body text-[15px] font-bold text-white no-underline focus:top-3 focus:text-white"
       >
         {skipLabel}
       </a>
-      <NewcomersHeader />
-      <main id="main" tabIndex={-1}>
+      <Header joinHref={SIGNUP_URL} />
+      <main id="main" tabIndex={-1} className="pt-[var(--header-h)]">
         <Hero />
         <TrustBanner />
         <BestWay />

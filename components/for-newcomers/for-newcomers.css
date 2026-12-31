@@ -16,13 +16,10 @@
   outline: none;
 }
 
-.nc section[id] {
-  scroll-margin-top: 70px;
-}
-@media (min-width: 760px) {
-  .nc section[id] {
-    scroll-margin-top: 90px;
-  }
+/* Keeps a section's heading clear of the fixed site header when reached by a #link. */
+.nc section[id],
+.nc #hlp {
+  scroll-margin-top: calc(var(--header-h) + 16px);
 }
 
 .nc-sr {

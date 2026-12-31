@@ -202,3 +202,10 @@
 .animate-float-delayed {
   animation: float-delayed 4s ease-in-out infinite 1s;
 }
+
+/* Visible keyboard focus for the site header, readable on white and on coloured backgrounds. */
+.header-focus:focus-visible {
+  outline: 3px solid #211f2b;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #ffffff;
+}
