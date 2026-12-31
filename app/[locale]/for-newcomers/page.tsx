@@ -1,5 +1,4 @@
 import type { Metadata } from "next"
-import { redirect } from "next/navigation"
 import { getDictionary } from "@/lib/get-dictionary"
 import { HomeNewFooter } from "@/components/home-new/footer"
 import { NewcomersHeader } from "@/components/for-newcomers/header"
@@ -9,6 +8,7 @@ import { LanguageProgram } from "@/components/for-newcomers/program"
 import { Conversations, Teachers } from "@/components/for-newcomers/people"
 import { ClosingBanner, Eligibility, Faq, Topics } from "@/components/for-newcomers/closing-sections"
 import { PAGE_LOCALES, type PageLocale } from "@/components/for-newcomers/data"
+import { LegacyNewcomersPage } from "@/components/for-newcomers/legacy-page"
 import "@/components/home-new/home-new.css"
 import "@/components/for-newcomers/for-newcomers.css"
 
@@ -23,7 +23,13 @@ type Props = { params: Promise<{ locale: string }> }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params
-  if (!isPageLocale(locale)) return {}
+  if (!isPageLocale(locale)) {
+    return {
+      title: "For Newcomers | Haven",
+      description:
+        "Haven helps newcomers and refugees in Canada practice English and French, build professional networks, and connect with welcoming Canadians.",
+    }
+  }
   const dictionary = await getDictionary(locale)
   const t = (key: string) => dictionary[key] || key
 
@@ -45,8 +51,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ForNewcomersPage({ params }: Props) {
   const { locale } = await params
-  // This page is published in English and Ukrainian only.
-  if (!isPageLocale(locale)) redirect("/en/for-newcomers")
+  // The new design is in English and Ukrainian; other languages keep the previous page until it is translated.
+  if (!isPageLocale(locale)) return <LegacyNewcomersPage />
 
   const dictionary = await getDictionary(locale)
   const skipLabel = dictionary["Skip to main content"] || "Skip to main content"

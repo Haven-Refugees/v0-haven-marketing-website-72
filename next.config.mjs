@@ -214,11 +214,6 @@ const nextConfig = {
         destination: '/:locale/for-newcomers#program',
         permanent: true,
       },
-      {
-        source: '/:locale(fr|es|ar|fa)/language-refugees',
-        destination: '/en/for-newcomers#program',
-        permanent: true,
-      },
     ]
   },
 }

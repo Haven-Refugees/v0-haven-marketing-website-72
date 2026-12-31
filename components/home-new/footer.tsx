@@ -3,6 +3,9 @@
 import { useTranslation } from "@/lib/i18n"
 import { DISPATCH_PATH, isDispatchListed } from "@/lib/dispatch/config"
 import { currentYear } from "@/lib/current-year"
+import { languageProgramPath } from "@/lib/program-path"
+
+const PROGRAM_PATH = "language-program"
 
 const COLUMNS = [
   {
@@ -17,7 +20,7 @@ const COLUMNS = [
     title: "Newcomers",
     links: [
       { label: "How we help", href: "/for-newcomers" },
-      { label: "Language Program", href: "/for-newcomers#program" },
+      { label: "Language Program", href: PROGRAM_PATH },
     ],
   },
   {
@@ -38,6 +41,7 @@ const SOCIALS = [
 ]
 
 function footerHref(href: string, locale: string, link: (path: string) => string): string {
+  if (href === PROGRAM_PATH) return link(languageProgramPath(locale))
   if (href.startsWith("/#")) return `/${locale}${href.slice(1)}`
   return href.startsWith("/") ? link(href) : href
 }

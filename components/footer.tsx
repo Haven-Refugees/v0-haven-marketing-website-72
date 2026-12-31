@@ -5,6 +5,7 @@ import { Instagram, Linkedin, Facebook } from "lucide-react"
 import { useTranslation } from "@/lib/i18n"
 import { DISPATCH_PATH, isDispatchListed } from "@/lib/dispatch/config"
 import { currentYear } from "@/lib/current-year"
+import { languageProgramPath } from "@/lib/program-path"
 
 export function Footer() {
   const { t, link, locale } = useTranslation()
@@ -58,7 +59,7 @@ export function Footer() {
               <Link href={link("/for-newcomers")} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
                 {t("How We Help")}
               </Link>
-              <Link href={link("/for-newcomers#program")} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
+              <Link href={link(languageProgramPath(locale))} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
                 {t("Haven Language Program")}
               </Link>
               
