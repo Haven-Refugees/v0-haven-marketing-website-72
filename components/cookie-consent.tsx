@@ -1,6 +1,6 @@
 "use client"
 
-import { useCallback, useEffect, useState } from "react"
+import { useCallback, useEffect, useId, useState } from "react"
 import { Cookie, X } from "lucide-react"
 import { useTranslation } from "@/lib/i18n"
 import { Button } from "@/components/ui/button"
@@ -48,6 +48,8 @@ export function CookieConsent() {
   const [visible, setVisible] = useState(false)
   const [showPreferences, setShowPreferences] = useState(false)
   const [analyticsEnabled, setAnalyticsEnabled] = useState(true)
+  const headingId = useId()
+  const analyticsLabelId = useId()
 
   useEffect(() => {
     const stored = getStoredConsent()
@@ -81,16 +83,16 @@ export function CookieConsent() {
   if (!visible || consent) return null
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-50 p-4 md:p-6">
+    <section aria-labelledby={headingId} className="fixed inset-x-0 bottom-0 z-50 p-4 md:p-6">
       <div className="mx-auto max-w-2xl rounded-xl border border-border bg-card shadow-raise p-5 md:p-6">
         {!showPreferences ? (
           <>
             <div className="flex items-start gap-3 mb-4">
-              <Cookie className="size-5 text-haven-purple shrink-0 mt-0.5" />
+              <Cookie aria-hidden="true" className="size-5 text-haven-purple shrink-0 mt-0.5" />
               <div>
-                <h3 className="font-sans text-base font-semibold text-foreground mb-1">
+                <h2 id={headingId} className="font-sans text-base font-semibold text-foreground mb-1">
                   {t("We use cookies")}
-                </h3>
+                </h2>
                 <p className="font-body text-sm text-muted-foreground leading-relaxed">
                   {t("We use essential cookies to run this site. With your consent, we also use analytics cookies to improve your experience.")}
                 </p>
@@ -124,17 +126,17 @@ export function CookieConsent() {
           <>
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
-                <Cookie className="size-5 text-haven-purple" />
-                <h3 className="font-sans text-base font-semibold text-foreground">
+                <Cookie aria-hidden="true" className="size-5 text-haven-purple" />
+                <h2 id={headingId} className="font-sans text-base font-semibold text-foreground">
                   {t("Manage preferences")}
-                </h3>
+                </h2>
               </div>
               <button
                 onClick={() => setShowPreferences(false)}
                 className="p-1 rounded-md hover:bg-muted transition-colors"
-                aria-label="Back"
+                aria-label={t("Back")}
               >
-                <X className="size-4 text-muted-foreground" />
+                <X aria-hidden="true" className="size-4 text-muted-foreground" />
               </button>
             </div>
             <div className="space-y-3 mb-4">
@@ -143,20 +145,20 @@ export function CookieConsent() {
                   <p className="font-body text-sm font-medium text-foreground">
                     {t("Essential cookies")}
                   </p>
-                  <p className="font-body text-xs text-muted-foreground">
+                  <p className="font-body text-xs text-foreground">
                     {t("Required for the website to function properly.")}
                   </p>
                 </div>
-                <span className="text-xs font-medium text-muted-foreground px-2 py-0.5 rounded bg-muted">
+                <span className="text-xs font-medium text-foreground px-2 py-0.5 rounded bg-muted">
                   {t("Always on")}
                 </span>
               </div>
               <div className="flex items-center justify-between p-3 rounded-lg bg-muted/50">
                 <div>
-                  <p className="font-body text-sm font-medium text-foreground">
+                  <p id={analyticsLabelId} className="font-body text-sm font-medium text-foreground">
                     {t("Analytics cookies")}
                   </p>
-                  <p className="font-body text-xs text-muted-foreground">
+                  <p className="font-body text-xs text-foreground">
                     {t("Help us understand how visitors use our site.")}
                   </p>
                 </div>
@@ -165,8 +167,10 @@ export function CookieConsent() {
                   className={`relative w-10 h-5 rounded-full transition-colors ${
                     analyticsEnabled ? "bg-haven-blue" : "bg-border"
                   }`}
+                  type="button"
                   role="switch"
                   aria-checked={analyticsEnabled}
+                  aria-labelledby={analyticsLabelId}
                 >
                   <span
                     className={`absolute top-0.5 left-0.5 size-4 rounded-full bg-white transition-transform ${
@@ -188,6 +192,6 @@ export function CookieConsent() {
           </>
         )}
       </div>
-    </div>
+    </section>
   )
 }
