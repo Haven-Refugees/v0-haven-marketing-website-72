@@ -1,0 +1,224 @@
+/* Behaviour the For Newcomers page cannot express with Tailwind utilities. Everything is scoped under .nc. */
+
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.nc) {
+    scroll-behavior: smooth;
+  }
+}
+
+.nc :where(a, button, summary, [tabindex]):focus-visible {
+  outline: 3px solid #211f2b;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+.nc #main:focus {
+  outline: none;
+}
+
+.nc section[id] {
+  scroll-margin-top: 70px;
+}
+@media (min-width: 760px) {
+  .nc section[id] {
+    scroll-margin-top: 90px;
+  }
+}
+
+.nc-sr {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.nc-scroll {
+  scrollbar-width: none;
+}
+.nc-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.nc details > summary {
+  list-style: none;
+}
+.nc details > summary::-webkit-details-marker {
+  display: none;
+}
+.nc-chev,
+.nc-plus {
+  transition: transform 200ms ease;
+}
+.nc details[open] > summary .nc-chev {
+  transform: rotate(180deg);
+}
+.nc details[open] > summary .nc-plus {
+  transform: rotate(45deg);
+}
+
+/* Hero chat: typing dots, then message 1 (~1.0–1.4s), typing, then message 2 (~3.1–3.5s). Plays once. */
+.nc-chat-cell {
+  display: grid;
+  max-width: 92%;
+}
+@media (min-width: 760px) {
+  .nc-chat-cell {
+    max-width: 82%;
+  }
+}
+.nc-chat-cell > * {
+  grid-area: 1 / 1;
+}
+.nc-typing {
+  opacity: 0;
+  align-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 14px 16px;
+}
+.nc-typing span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #8a8597;
+  animation: ncDot 1s 4;
+}
+.nc-typing span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.nc-typing span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.nc-typing-a {
+  justify-self: start;
+  background: #fff1ec;
+  border-radius: 18px 18px 18px 6px;
+  animation: ncTypA 10s 1 both;
+}
+.nc-typing-b {
+  justify-self: end;
+  background: #f1e8fe;
+  border-radius: 18px 18px 6px 18px;
+  animation: ncTypB 10s 1 both;
+}
+.nc-msg-a {
+  transform-origin: bottom left;
+  animation: ncMsgA 10s 1 both;
+}
+.nc-msg-b {
+  transform-origin: bottom right;
+  animation: ncMsgB 10s 1 both;
+}
+@keyframes ncTypA {
+  0%, 2% { opacity: 0; }
+  4%, 9% { opacity: 1; }
+  10%, 100% { opacity: 0; }
+}
+@keyframes ncTypB {
+  0%, 20% { opacity: 0; }
+  22%, 30% { opacity: 1; }
+  31%, 100% { opacity: 0; }
+}
+@keyframes ncMsgA {
+  0%, 10% {
+    opacity: 0;
+    transform: scale(0.6) translateY(10px);
+    animation-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  14%, 100% { opacity: 1; transform: none; }
+}
+@keyframes ncMsgB {
+  0%, 31% {
+    opacity: 0;
+    transform: scale(0.6) translateY(10px);
+    animation-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  35%, 100% { opacity: 1; transform: none; }
+}
+@keyframes ncDot {
+  0%, 100% { transform: translateY(0); opacity: 0.5; }
+  50% { transform: translateY(-3px); opacity: 1; }
+}
+
+/* Trust banner on phones: CBC, then the charity line at 2.4s, back to CBC at 4.8s, then it stops. */
+@media (max-width: 759.98px) {
+  .nc-trust-rotate {
+    display: grid;
+    align-items: center;
+  }
+  .nc-trust-rotate > * {
+    grid-area: 1 / 1;
+  }
+  .nc-trust-a {
+    animation: ncTrustA 4.8s 1 both;
+  }
+  .nc-trust-b {
+    animation: ncTrustB 4.8s 1 both;
+  }
+}
+@keyframes ncTrustA {
+  0%, 46% { opacity: 1; visibility: visible; }
+  50%, 96% { opacity: 0; visibility: hidden; }
+  100% { opacity: 1; visibility: visible; }
+}
+@keyframes ncTrustB {
+  0%, 46% { opacity: 0; visibility: hidden; }
+  50%, 96% { opacity: 1; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+/* Volunteer list: slow vertical loop that pauses on hover or with the pause button. */
+.nc-vol {
+  -webkit-mask-image: linear-gradient(transparent, #000 9%, #000 91%, transparent);
+  mask-image: linear-gradient(transparent, #000 9%, #000 91%, transparent);
+}
+.nc-vol-track {
+  animation: ncVolUp 84s linear infinite;
+}
+.nc-vol:hover .nc-vol-track,
+.nc-vol[data-paused="true"] .nc-vol-track {
+  animation-play-state: paused;
+}
+@keyframes ncVolUp {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nc *,
+  .nc *::before,
+  .nc *::after {
+    transition-duration: 0.01ms !important;
+  }
+  .nc-typing {
+    display: none;
+  }
+  .nc-msg-a,
+  .nc-msg-b,
+  .nc-vol-track {
+    animation: none;
+  }
+  /* The list no longer moves, so let people scroll it themselves. */
+  .nc-vol {
+    overflow-y: auto !important;
+  }
+  .nc-trust-rotate {
+    display: flex !important;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .nc-trust-a,
+  .nc-trust-b {
+    animation: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+}

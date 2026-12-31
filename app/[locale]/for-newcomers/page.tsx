@@ -1,34 +1,81 @@
-import { Header } from "@/components/header"
-import { Footer } from "@/components/footer"
-import { NewcomersHero } from "@/components/newcomers/hero"
-import { ChooseYourPath } from "@/components/newcomers/choose-your-path"
-import { HavenLanguageProgram } from "@/components/newcomers/haven-language-program"
-import { HavenConnect } from "@/components/newcomers/haven-connect"
-import { Eligibility } from "@/components/newcomers/eligibility"
-import { NewcomersFaq } from "@/components/newcomers/faq"
-import { NewcomersCta } from "@/components/newcomers/cta"
+import type { Metadata } from "next"
+import { redirect } from "next/navigation"
+import { getDictionary } from "@/lib/get-dictionary"
+import { HomeNewFooter } from "@/components/home-new/footer"
+import { NewcomersHeader } from "@/components/for-newcomers/header"
+import { Hero, TrustBanner } from "@/components/for-newcomers/hero"
+import { BestWay, ChooseHowToLearn } from "@/components/for-newcomers/ways-to-learn"
+import { LanguageProgram } from "@/components/for-newcomers/program"
+import { Conversations, Teachers } from "@/components/for-newcomers/people"
+import { ClosingBanner, Eligibility, Faq, Topics } from "@/components/for-newcomers/closing-sections"
+import { PAGE_LOCALES, type PageLocale } from "@/components/for-newcomers/data"
+import "@/components/home-new/home-new.css"
+import "@/components/for-newcomers/for-newcomers.css"
 
-export const dynamic = 'force-dynamic'
+const SITE = "https://findhaven.org"
+const pageUrl = (locale: PageLocale) => `${SITE}/${locale}/for-newcomers`
 
-export const metadata = {
-  title: 'For Newcomers | Haven',
-  description: 'Haven helps newcomers and refugees in Canada practice English and French, build professional networks, and connect with welcoming Canadians.',
+function isPageLocale(locale: string): locale is PageLocale {
+  return (PAGE_LOCALES as readonly string[]).includes(locale)
 }
 
-export default function ForNewcomersPage() {
+type Props = { params: Promise<{ locale: string }> }
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params
+  if (!isPageLocale(locale)) return {}
+  const dictionary = await getDictionary(locale)
+  const t = (key: string) => dictionary[key] || key
+
+  return {
+    title: t("For Newcomers | Haven"),
+    description: t(
+      "Practise English or French for free with Canadian volunteers, or join small online classes with professional teachers. For refugees and newcomers in Canada.",
+    ),
+    alternates: {
+      canonical: pageUrl(locale),
+      languages: {
+        en: pageUrl("en"),
+        uk: pageUrl("uk"),
+        "x-default": pageUrl("en"),
+      },
+    },
+  }
+}
+
+export default async function ForNewcomersPage({ params }: Props) {
+  const { locale } = await params
+  // This page is published in English and Ukrainian only.
+  if (!isPageLocale(locale)) redirect("/en/for-newcomers")
+
+  const dictionary = await getDictionary(locale)
+  const skipLabel = dictionary["Skip to main content"] || "Skip to main content"
+
   return (
-    <>
-      <Header />
-      <main className="min-h-screen">
-        <NewcomersHero />
-        <ChooseYourPath />
-        <HavenLanguageProgram />
-        <HavenConnect />
+    <div className="nc bg-white font-body text-nc-ink">
+      <a
+        href="#main"
+        className="absolute left-4 top-[-80px] z-50 rounded-full bg-nc-ink px-5 py-3 font-body text-[15px] font-bold text-white no-underline focus:top-3 focus:text-white"
+      >
+        {skipLabel}
+      </a>
+      <NewcomersHeader />
+      <main id="main" tabIndex={-1}>
+        <Hero />
+        <TrustBanner />
+        <BestWay />
+        <ChooseHowToLearn />
+        <LanguageProgram />
+        <Teachers />
+        <Conversations />
+        <Topics />
         <Eligibility />
-        <NewcomersFaq />
-        <NewcomersCta />
+        <Faq />
+        <ClosingBanner />
       </main>
-      <Footer />
-    </>
+      <div className="hn">
+        <HomeNewFooter />
+      </div>
+    </div>
   )
 }

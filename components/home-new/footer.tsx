@@ -16,7 +16,7 @@ const COLUMNS = [
     title: "Newcomers",
     links: [
       { label: "How we help", href: "/for-newcomers" },
-      { label: "Classes", href: "/language-refugees" },
+      { label: "Classes", href: "/for-newcomers#program" },
     ],
   },
   {

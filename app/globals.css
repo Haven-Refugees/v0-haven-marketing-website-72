@@ -139,6 +139,35 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
+/* For Newcomers page tokens (see components/for-newcomers). `nc:` is its single 760px breakpoint. */
+@theme {
+  --breakpoint-nc: 760px;
+  --color-nc-ink: #211f2b;
+  --color-nc-ink-2: #3d3a47;
+  --color-nc-ink-3: #5e5a68;
+  --color-nc-blue: #2451f1;
+  --color-nc-blue-hover: #1a3fcc;
+  --color-nc-blue-soft: #e4eafe;
+  --color-nc-blue-label: #4256c8;
+  --color-nc-purple: #ae77fe;
+  --color-nc-purple-deep: #4b1fa8;
+  --color-nc-lilac: #f6f1fe;
+  --color-nc-lilac-2: #f1e8fe;
+  --color-nc-lilac-border: #e3d6fb;
+  --color-nc-coral: #ff8b75;
+  --color-nc-peach: #ffe9e3;
+  --color-nc-peach-2: #ffe1d8;
+  --color-nc-peach-3: #fff1ec;
+  --color-nc-peach-text: #7a2a16;
+  --color-nc-peach-label: #b4361c;
+  --color-nc-mint: #e2f4ea;
+  --color-nc-cream: #f7f4ef;
+  --color-nc-warm-grey: #f5f3ef;
+  --color-nc-cream-card: #fffdf8;
+  --color-nc-line: #e7e4ee;
+  --color-nc-outline: #cfcbd8;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;

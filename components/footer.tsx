@@ -57,7 +57,7 @@ export function Footer() {
               <Link href={link("/for-newcomers")} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
                 {t("How We Help")}
               </Link>
-              <Link href={link("/language-refugees")} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
+              <Link href={link("/for-newcomers#program")} className="font-body text-white/80 hover:text-white transition-colors text-sm md:text-base">
                 {t("Haven Language Program")}
               </Link>
               

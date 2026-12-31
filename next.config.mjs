@@ -205,7 +205,13 @@ const nextConfig = {
       },
       {
         source: '/ukrainian-hlp',
-        destination: '/uk/language-refugees',
+        destination: '/uk/for-newcomers#program',
+        permanent: true,
+      },
+      // The Language Program page was merged into For Newcomers.
+      {
+        source: '/:locale(en|uk)/language-refugees',
+        destination: '/:locale/for-newcomers#program',
         permanent: true,
       },
     ]
