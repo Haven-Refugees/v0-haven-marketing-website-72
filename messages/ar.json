@@ -497,7 +497,7 @@
   "Volunteer questions": "أسئلة المتطوعين",
   "Newcomers": "القادمون الجدد",
   "Full FAQ": "جميع الأسئلة الشائعة",
-  "© 2026 Haven Refugees. Registered Canadian charity, CRA #758177547 RR 0001": "© 2026 Haven Refugees. منظمة خيرية كندية مسجّلة، CRA #758177547 RR 0001",
+  "© {year} Haven Refugees. Registered Canadian charity, CRA #758177547 RR 0001": "© {year} Haven Refugees. منظمة خيرية كندية مسجّلة، CRA #758177547 RR 0001",
   "Questions? ": "لديك أسئلة؟ ",
   "Haven on social media": "Haven على وسائل التواصل الاجتماعي",
   "Yes! You can meet with refugees across the country.": "نعم! يمكنك لقاء لاجئين من جميع أنحاء البلاد.",
@@ -513,5 +513,8 @@
   "volunteer": "متطوع",
   "hover to read": "مرّر المؤشر للقراءة",
   "Show {name}’s story": "اعرض قصة {name}",
-  "Volunteer stories": "قصص المتطوعين"
+  "Volunteer stories": "قصص المتطوعين",
+  "Language Program": "البرنامج اللغوي",
+  "Back": "رجوع",
+  "Skip to main content": "انتقل إلى المحتوى الرئيسي"
 }

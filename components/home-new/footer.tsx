@@ -2,6 +2,10 @@
 
 import { useTranslation } from "@/lib/i18n"
 import { DISPATCH_PATH, isDispatchListed } from "@/lib/dispatch/config"
+import { currentYear } from "@/lib/current-year"
+import { languageProgramPath } from "@/lib/program-path"
+
+const PROGRAM_PATH = "language-program"
 
 const COLUMNS = [
   {
@@ -16,7 +20,7 @@ const COLUMNS = [
     title: "Newcomers",
     links: [
       { label: "How we help", href: "/for-newcomers" },
-      { label: "Classes", href: "/language-refugees" },
+      { label: "Language Program", href: PROGRAM_PATH },
     ],
   },
   {
@@ -37,6 +41,7 @@ const SOCIALS = [
 ]
 
 function footerHref(href: string, locale: string, link: (path: string) => string): string {
+  if (href === PROGRAM_PATH) return link(languageProgramPath(locale))
   if (href.startsWith("/#")) return `/${locale}${href.slice(1)}`
   return href.startsWith("/") ? link(href) : href
 }
@@ -81,7 +86,9 @@ export function HomeNewFooter() {
       </div>
 
       <div className="hn-foot-bottom">
-        <p>{t("© 2026 Haven Refugees. Registered Canadian charity, CRA #758177547 RR 0001")}</p>
+        <p suppressHydrationWarning>
+          {t("© {year} Haven Refugees. Registered Canadian charity, CRA #758177547 RR 0001").replace("{year}", currentYear())}
+        </p>
         <p>
           {t("Questions? ")}
           <a href="mailto:info@findhaven.org" className="hn-foot-inline-link">

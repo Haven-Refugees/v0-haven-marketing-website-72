@@ -4,6 +4,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { useTranslation } from "@/lib/i18n"
+import { languageProgramPath } from "@/lib/program-path"
 import { useTrackingLink } from "@/components/tracking-provider"
 
 const programStructure = [
@@ -28,7 +29,7 @@ const programStructure = [
 ]
 
 export function HavenLanguageProgram() {
-  const { t, link } = useTranslation()
+  const { t, link, locale } = useTranslation()
   const withTracking = useTrackingLink()
 
   return (
@@ -118,7 +119,7 @@ export function HavenLanguageProgram() {
               <Link href={withTracking("https://app.findhaven.org/signup")}>{t("Join the Program")}</Link>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href={link("/language-refugees")}>{t("Learn more")}</Link>
+              <Link href={link(languageProgramPath(locale))}>{t("Learn more")}</Link>
             </Button>
           </div>
         </div>

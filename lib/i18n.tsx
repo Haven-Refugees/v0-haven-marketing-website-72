@@ -30,10 +30,8 @@ export function TranslationProvider({
   dictionary: Dictionary
   children: ReactNode
 }) {
-  const t = (key: string): string => {
-    if (locale === defaultLocale) return key
-    return dictionary[key] || key
-  }
+  // English falls back to the key itself, so messages/en.json only needs the strings that have one.
+  const t = (key: string): string => dictionary[key] || key
 
   const link = (path: string): string => {
     if (path.startsWith("http")) return path
