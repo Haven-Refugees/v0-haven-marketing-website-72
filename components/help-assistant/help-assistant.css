@@ -1,0 +1,354 @@
+/* Homepage help assistant. Scoped under .hn-help and uses the .hn design tokens. */
+
+.hn-help {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  font-family: var(--hn-font-body);
+  color: var(--hn-body);
+  pointer-events: none;
+}
+
+.hn-help > * {
+  pointer-events: auto;
+}
+
+.hn-help :where(button, a) {
+  font: inherit;
+}
+
+.hn-help :is(button, a):focus-visible,
+.hn-help-view-title:focus-visible {
+  outline: 2px solid var(--hn-blue);
+  outline-offset: 2px;
+}
+
+.hn-help-view-title:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Bubble */
+.hn-help-bubble {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 0 20px 0 16px;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--hn-blue);
+  color: var(--hn-white);
+  font-family: var(--hn-font-heading);
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(17, 24, 80, 0.22);
+  transition: background-color 200ms ease;
+}
+
+.hn-help-bubble:hover {
+  background: var(--hn-blue-hover);
+}
+
+.hn-help-bubble:focus-visible {
+  outline-offset: 3px;
+}
+
+/* Panel */
+.hn-help-panel {
+  display: flex;
+  flex-direction: column;
+  width: min(400px, calc(100vw - 40px));
+  max-height: min(640px, calc(100dvh - var(--hn-header-h, 80px) - 100px));
+  overflow: hidden;
+  background: var(--hn-white);
+  border: 1px solid var(--hn-border);
+  border-radius: 20px;
+  box-shadow: 0 20px 48px rgba(17, 24, 80, 0.18);
+  animation: hn-help-in 180ms ease-out;
+}
+
+@keyframes hn-help-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hn-help-panel {
+    animation: none;
+  }
+}
+
+.hn-help-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 16px 14px 20px;
+  background: var(--hn-lilac-pale);
+  border-bottom: 1px solid var(--hn-lilac-border);
+}
+
+.hn-help-header-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hn-help-title {
+  margin: 0;
+  font-family: var(--hn-font-heading);
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 1.25;
+  color: var(--hn-text);
+}
+
+.hn-help-disclaimer {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--hn-body);
+}
+
+.hn-help-close {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--hn-text);
+  cursor: pointer;
+}
+
+.hn-help-close:hover {
+  background: var(--hn-lilac);
+}
+
+.hn-help-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 18px 20px;
+}
+
+.hn-help-view {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hn-help-view-title {
+  margin: 0;
+  font-family: var(--hn-font-heading);
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 1.35;
+  color: var(--hn-text);
+  text-wrap: pretty;
+}
+
+.hn-help-back {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 32px;
+  padding: 0 8px 0 2px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--hn-blue);
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.hn-help-back:hover {
+  text-decoration: underline;
+}
+
+.hn-help-options,
+.hn-help-questions,
+.hn-help-notices {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hn-help-options {
+  gap: 8px;
+}
+
+.hn-help-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 16px;
+  border: 1.5px solid var(--hn-border-strong);
+  border-radius: 14px;
+  background: var(--hn-white);
+  color: var(--hn-text);
+  font-family: var(--hn-font-heading);
+  font-weight: 700;
+  font-size: 16px;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 200ms ease,
+    background-color 200ms ease;
+}
+
+.hn-help-option:hover {
+  border-color: var(--hn-blue);
+  background: var(--hn-lilac-pale);
+}
+
+.hn-help-questions {
+  border-top: 1px solid var(--hn-border);
+}
+
+.hn-help-question {
+  display: block;
+  width: 100%;
+  padding: 12px 2px;
+  border: 0;
+  border-bottom: 1px solid var(--hn-border);
+  background: transparent;
+  color: var(--hn-text);
+  font-size: 16px;
+  line-height: 1.45;
+  text-align: left;
+  cursor: pointer;
+}
+
+.hn-help-question:hover {
+  color: var(--hn-blue);
+}
+
+.hn-help-answer {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--hn-body);
+  overflow-wrap: anywhere;
+}
+
+.hn-help-urgent-text {
+  color: var(--hn-text);
+  font-weight: 500;
+}
+
+.hn-help-notices {
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--hn-offwhite);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--hn-text);
+}
+
+.hn-help-link {
+  color: var(--hn-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.hn-help-link:hover {
+  color: var(--hn-blue-hover);
+}
+
+/* Footer */
+.hn-help-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 20px 16px;
+  border-top: 1px solid var(--hn-border);
+  background: var(--hn-white);
+}
+
+.hn-help-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.hn-help-urgent,
+.hn-help-email {
+  flex: 1 1 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 9999px;
+  font-family: var(--hn-font-heading);
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hn-help-urgent {
+  border: 1.5px solid var(--hn-coral);
+  background: var(--hn-coral-pale);
+  color: var(--hn-text);
+}
+
+.hn-help-urgent:hover {
+  background: var(--hn-coral-light);
+}
+
+.hn-help-email {
+  border: 1.5px solid var(--hn-blue);
+  background: var(--hn-white);
+  color: var(--hn-blue);
+}
+
+.hn-help-email:hover {
+  background: var(--hn-lilac-pale);
+}
+
+.hn-help-privacy {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--hn-body);
+}
+
+/* Phones: panel becomes a bottom sheet above the bubble. */
+@media (max-width: 519.98px) {
+  .hn-help {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+  }
+
+  .hn-help-panel {
+    width: 100%;
+    max-height: calc(100dvh - var(--hn-header-h, 64px) - 88px);
+  }
+}
