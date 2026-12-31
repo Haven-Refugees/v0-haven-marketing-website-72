@@ -30,12 +30,12 @@ const nextConfig = {
     return [
       {
         source: '/irc',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=irc&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=irc&utm_medium=website#program',
         permanent: false,
       },
       {
         source: '/achev',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=achev&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=achev&utm_medium=website#program',
         permanent: false,
       },
       {
@@ -60,12 +60,12 @@ const nextConfig = {
       },
       {
         source: '/rcc',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=rcc&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=rcc&utm_medium=website#program',
         permanent: false,
       },
       {
         source: '/clarc',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=clarc&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=clarc&utm_medium=website#program',
         permanent: false,
       },
       {
@@ -85,7 +85,7 @@ const nextConfig = {
       },
       {
         source: '/tbb',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=tbb&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=tbb&utm_medium=website#program',
         permanent: false,
       },
       {
@@ -100,7 +100,7 @@ const nextConfig = {
       },
       {
         source: '/lepont',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=lepont&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=lepont&utm_medium=website#program',
         permanent: false,
       },
       {
@@ -110,7 +110,7 @@ const nextConfig = {
       },
       {
         source: '/newcircles',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=newcircles&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=newcircles&utm_medium=website#program',
         permanent: false,
       },
       {
@@ -120,7 +120,7 @@ const nextConfig = {
       },
       {
         source: '/f4pf',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=f4pf&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=f4pf&utm_medium=website#program',
         permanent: false,
       },
       {
@@ -135,7 +135,7 @@ const nextConfig = {
       },
       {
         source: '/lef',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=lef&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=lef&utm_medium=website#program',
         permanent: false,
       },
       {
@@ -150,7 +150,7 @@ const nextConfig = {
       },
       {
         source: '/isans',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=isans&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=isans&utm_medium=website#program',
         permanent: false,
       },
       {
@@ -165,7 +165,7 @@ const nextConfig = {
       },
       {
         source: '/newbornlander',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=newbornlander&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=newbornlander&utm_medium=website#program',
         permanent: false,
       },
       {
@@ -175,7 +175,7 @@ const nextConfig = {
       },
       {
         source: '/isc',
-        destination: 'https://www.findhaven.org/en/language-refugees?utm_campaign=referral&utm_source=isc&utm_medium=website',
+        destination: '/en/for-newcomers?utm_campaign=referral&utm_source=isc&utm_medium=website#program',
         permanent: false,
       },
       {
@@ -190,7 +190,7 @@ const nextConfig = {
       },
       {
         source: '/partnerships',
-        destination: '/language-refugees',
+        destination: '/en/for-newcomers#program',
         permanent: true,
       },
       {
@@ -212,6 +212,11 @@ const nextConfig = {
       {
         source: '/:locale(en|uk)/language-refugees',
         destination: '/:locale/for-newcomers#program',
+        permanent: true,
+      },
+      {
+        source: '/:locale(fr|es|ar|fa)/language-refugees',
+        destination: '/en/for-newcomers#program',
         permanent: true,
       },
     ]
