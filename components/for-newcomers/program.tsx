@@ -16,6 +16,7 @@ import {
   TrendingUp,
 } from "lucide-react"
 import { useTranslation } from "@/lib/i18n"
+import Image from "next/image"
 import { CLASSES_URL, IMG, STORIES, type StoryIcon } from "./data"
 import { btnPrimary, container, h2, roundBtn, sectionPad } from "./styles"
 
@@ -99,12 +100,12 @@ function StoryCarousel() {
               className="flex w-full shrink-0 snap-start flex-col px-5 py-8 nc:px-9 nc:py-14"
             >
               <div className="flex items-center gap-4 nc:gap-5">
-                <img
+                <Image
                   src={`${IMG}/${story.photo}`}
                   alt={t(story.alt)}
                   width={160}
                   height={160}
-                  loading={index === 0 ? "eager" : "lazy"}
+                  sizes="(min-width: 760px) 160px, 104px"
                   className="size-[104px] shrink-0 rounded-[20px] object-cover nc:size-40"
                 />
                 <div className="min-w-0">

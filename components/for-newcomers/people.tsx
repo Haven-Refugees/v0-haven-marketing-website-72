@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { ChevronDown, Pause, Play, Video } from "lucide-react"
 import { useTranslation } from "@/lib/i18n"
+import Image from "next/image"
 import { IMG, SIGNUP_URL, TEACHERS, VOLUNTEERS } from "./data"
 import { container, h2, lede, sectionPad } from "./styles"
 import { fill } from "./text"
@@ -39,12 +40,12 @@ export function Teachers() {
         >
           {TEACHERS.map((teacher) => (
             <li key={teacher.photo} className="shrink-0 basis-[40%] snap-start nc:basis-auto">
-              <img
+              <Image
                 src={`${IMG}/${teacher.photo}`}
                 alt={t(teacher.name)}
                 width={200}
                 height={200}
-                loading="lazy"
+                sizes="(min-width: 1200px) 152px, (min-width: 760px) 13vw, 40vw"
                 className="block aspect-square w-full rounded-[20px] object-cover"
               />
               <p className="mb-0 mt-3 font-sans text-base font-bold text-nc-ink">{t(teacher.name)}</p>
@@ -78,7 +79,7 @@ function VolunteerRow({ volunteer, decorative }: { volunteer: (typeof VOLUNTEERS
   const { t } = useTranslation()
   return (
     <li className="flex items-center gap-4 border-b border-[#EEEBF3] py-3.5">
-      <img
+      <Image
         src={`${IMG}/${volunteer.photo}`}
         alt={decorative ? "" : t(volunteer.alt)}
         width={60}
@@ -140,13 +141,12 @@ function VolunteersCard() {
           {VOLUNTEERS.slice(6, 7)
             .concat(VOLUNTEERS.slice(1, 4))
             .map((v, i) => (
-              <img
+              <Image
                 key={v.photo}
                 src={`${IMG}/${v.photo}`}
                 alt=""
                 width={36}
                 height={36}
-                loading="lazy"
                 className={`size-9 rounded-full border-2 border-white object-cover ${i > 0 ? "-ml-2.5" : ""}`}
               />
             ))}

@@ -1,6 +1,7 @@
 "use client"
 
 import { useTranslation } from "@/lib/i18n"
+import Image from "next/image"
 import { IMG, SIGNUP_URL } from "./data"
 import { btnPrimary, container } from "./styles"
 import { emphasize } from "./text"
@@ -29,10 +30,13 @@ function CallCard() {
       <div className="mt-[18px] grid grid-cols-2 gap-3">
         {tiles.map((tile) => (
           <div key={tile.src} className={`relative aspect-[4/5] overflow-hidden rounded-3xl ${tile.tile}`}>
-            <img
+            <Image
               src={`${IMG}/${tile.src}`}
               alt=""
-              className="absolute inset-0 block size-full object-cover"
+              fill
+              preload
+              sizes="(min-width: 1200px) 270px, (min-width: 760px) 24vw, 44vw"
+              className="block object-cover"
               style={{ objectPosition: tile.pos }}
             />
             <span
@@ -145,7 +149,7 @@ export function TrustBanner() {
             <span className="font-body text-[15px] font-semibold text-nc-ink-2 nc:text-[clamp(15px,1.3vw,18px)]">
               {t("As featured on")}
             </span>
-            <img
+            <Image
               src={`${IMG}/cbc-logo.png`}
               alt={t("CBC")}
               width={455}

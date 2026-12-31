@@ -28,7 +28,7 @@ export function GoogleTagManager() {
       `}</Script>
 
       {/* Google Tag Manager */}
-      <Script id="gtm" strategy="afterInteractive">{`
+      <Script id="gtm" strategy="lazyOnload">{`
         (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
         new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
         j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -52,7 +52,7 @@ export function GoogleTagManager() {
 export function FacebookPixel() {
   return (
     <>
-      <Script id="facebook-pixel" strategy="afterInteractive">{`
+      <Script id="facebook-pixel" strategy="lazyOnload">{`
         !function(f,b,e,v,n,t,s)
         {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
         n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -61,7 +61,10 @@ export function FacebookPixel() {
         t.src=v;s=b.getElementsByTagName(e)[0];
         s.parentNode.insertBefore(t,s)}(window, document,'script',
         'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('consent', 'revoke');
+        // Loads after the page, so it may start after the cookie banner has already applied a stored choice.
+        var fbGranted = false;
+        try { fbGranted = localStorage.getItem("${CONSENT_KEY}") === "all" } catch (e) {}
+        fbq('consent', fbGranted ? 'grant' : 'revoke');
         fbq('init', '795925732829678');
         fbq('track', 'PageView');
       `}</Script>
@@ -80,7 +83,7 @@ export function FacebookPixel() {
  */
 export function OpenAIAdsPixel() {
   return (
-    <Script id="openai-ads-pixel" strategy="afterInteractive">{`
+    <Script id="openai-ads-pixel" strategy="lazyOnload">{`
       !function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");
       var granted = false;
       try { granted = localStorage.getItem("${CONSENT_KEY}") === "all" } catch (e) {}

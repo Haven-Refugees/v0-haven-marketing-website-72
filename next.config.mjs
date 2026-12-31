@@ -4,7 +4,8 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
   images: {
-    unoptimized: true,
+    // Images are resized and converted to modern formats on Vercel. Remote images must come from these hosts.
+    remotePatterns: [{ protocol: 'https', hostname: 'hebbkx1anhila5yf.public.blob.vercel-storage.com' }],
   },
   outputFileTracingIncludes: { '/*/dispatch{,/*}': ['./content/dispatch/**/*'] },
   // Reverse-proxy PostHog through /ingest to reduce ad-blocker loss

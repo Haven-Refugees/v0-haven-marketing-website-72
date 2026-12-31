@@ -3,6 +3,7 @@
 import { useRef } from "react"
 import { Check, ChevronDown, ChevronLeft, ChevronRight, Mic, PhoneOff, Plus, Video } from "lucide-react"
 import { useTranslation } from "@/lib/i18n"
+import Image from "next/image"
 import { ELIGIBILITY_INCLUDES, ELIGIBILITY_RULES, FAQS, HELP_CENTRE_URL, IMG, SIGNUP_URL, TOPICS } from "./data"
 import { TOPIC_ICONS } from "./illustrations"
 import { btnOutline, btnPrimary, btnPrimarySm, container, h2, lede, roundBtn, sectionPad } from "./styles"
@@ -212,11 +213,13 @@ function Phone({ main, pip, tilt }: { main: string; pip: string; tilt: string })
       className={`hidden w-[clamp(180px,17vw,240px)] shrink-0 rounded-[22px] bg-nc-ink p-2 shadow-[0_22px_48px_rgba(8,16,70,0.35)] lg:block ${tilt}`}
     >
       <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
-        <img src={`${IMG}/${main}`} alt="" loading="lazy" className="absolute inset-0 size-full object-cover" />
-        <img
+        <Image src={`${IMG}/${main}`} alt="" fill sizes="240px" className="object-cover" />
+        <Image
           src={`${IMG}/${pip}`}
           alt=""
-          loading="lazy"
+          width={72}
+          height={72}
+          sizes="72px"
           className="absolute right-2 top-2 aspect-square w-[30%] rounded-xl border-2 border-white object-cover"
         />
       </div>
@@ -245,13 +248,12 @@ export function ClosingBanner() {
         <div className="w-full max-w-[580px] rounded-[28px] bg-nc-cream-card px-6 py-10 text-center nc:px-12 nc:py-14">
           <div aria-hidden="true" className="flex justify-center">
             {["closing-avatar-1.jpg", "closing-avatar-2.jpg", "closing-avatar-3.jpg"].map((src, i) => (
-              <img
+              <Image
                 key={src}
                 src={`${IMG}/${src}`}
                 alt=""
                 width={52}
                 height={52}
-                loading="lazy"
                 className={`size-[52px] rounded-full border-2 border-nc-cream-card object-cover ${i > 0 ? "-ml-2" : ""}`}
               />
             ))}

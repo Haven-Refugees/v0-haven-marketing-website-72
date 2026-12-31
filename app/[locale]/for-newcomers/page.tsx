@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { getDictionary } from "@/lib/get-dictionary"
+import { SITE_URL } from "@/lib/dispatch/config"
 import { HomeNewFooter } from "@/components/home-new/footer"
 import { Header } from "@/components/header"
 import { Hero, TrustBanner } from "@/components/for-newcomers/hero"
@@ -12,8 +13,7 @@ import { LegacyNewcomersPage } from "@/components/for-newcomers/legacy-page"
 import "@/components/home-new/home-new.css"
 import "@/components/for-newcomers/for-newcomers.css"
 
-const SITE = "https://findhaven.org"
-const pageUrl = (locale: PageLocale) => `${SITE}/${locale}/for-newcomers`
+const pageUrl = (locale: PageLocale) => `${SITE_URL}/${locale}/for-newcomers`
 
 function isPageLocale(locale: string): locale is PageLocale {
   return (PAGE_LOCALES as readonly string[]).includes(locale)
